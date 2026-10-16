@@ -1,0 +1,52 @@
+
+ // Proyecto Corto 2 - Calculadora
+ // FPGA Tang Nano 9K
+ // Propuesta de asignacion de pines
+ // Ajustar nombres a los puertos del top final
+
+ // RELOJ 27 MHz
+ IO_LOC "clk" 52;
+ IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+ // RESET EXTERNO
+ IO_LOC "reset" 69;
+ IO_PORT "reset" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+
+ // DISPLAY: SEGMENTOS a-g
+ IO_LOC "seg[6]" 25;
+ IO_LOC "seg[5]" 26;
+ IO_LOC "seg[4]" 27;
+ IO_LOC "seg[3]" 28;
+ IO_LOC "seg[2]" 29;
+ IO_LOC "seg[1]" 30;
+ IO_LOC "seg[0]" 33;
+
+ // DISPLAY: SELECCION DE DIGITOS
+ IO_LOC "dig_sel[0]" 34;
+ IO_LOC "dig_sel[1]" 40;
+ IO_LOC "dig_sel[2]" 35;
+ IO_LOC "dig_sel[3]" 41;
+
+ // Configuracion electrica de los segmentos
+ IO_PORT "seg[6:0]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=4;
+
+ // Configuracion de seleccion de digitos
+ IO_PORT "dig_sel[3:0]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=4;
+
+ // TECLADO - FILAS
+ IO_LOC "fila[0]" 42;
+ IO_LOC "fila[1]" 51;
+ IO_LOC "fila[2]" 53;
+ IO_LOC "fila[3]" 54;
+
+ // TECLADO - COLUMNAS
+ IO_LOC "columna[0]" 55;
+ IO_LOC "columna[1]" 56;
+ IO_LOC "columna[2]" 57;
+ IO_LOC "columna[3]" 68;
+
+ // Filas como entradas con pull-down externo
+ IO_PORT "fila[3:0]" IO_TYPE=LVCMOS33 PULL_MODE=NONE;
+
+ // Columnas como salidas de barrido
+ IO_PORT "columna[3:0]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=4;

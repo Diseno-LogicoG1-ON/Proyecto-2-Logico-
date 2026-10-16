@@ -1,0 +1,484 @@
+# Proyecto II: Diseño digital sincrónico en HDL
+
+**Escuela de Ingeniería Electrónica — Instituto Tecnológico de Costa Rica**  
+**EL-3307 Diseño Lógico | II Semestre de 2026**  
+**Proyecto Corto 2**  
+**Integrantes:** Luis Gabriel, Óscar y Nathan  
+**Fecha límite según el enunciado:** 22 de octubre de 2026.
+
+
+## 1. Abreviaturas y definiciones
+
+| Término | Significado |
+|---|---|
+| **FPGA** | *Field-Programmable Gate Array*: circuito integrado reconfigurable para implementar lógica digital. |
+| **HDL** | *Hardware Description Language*: lenguaje de descripción de hardware. |
+| **SystemVerilog** | Lenguaje empleado para describir y verificar los módulos digitales del proyecto. |
+| **RTL** | *Register-Transfer Level*: descripción de transferencias entre registros y lógica asociada. |
+| **FSM** | *Finite-State Machine*: máquina de estados finitos. |
+| **BCD** | *Binary-Coded Decimal*: cada cifra decimal se representa mediante cuatro bits. |
+| **ROM** | *Read-Only Memory*: memoria de consulta utilizada aquí para convertir binario a BCD. |
+| **GPIO** | *General-Purpose Input/Output*: terminal configurable de entrada o salida. |
+| **LUT** | *Look-Up Table*: recurso lógico programable de la FPGA. |
+| **PnR** | *Place and Route*: colocación y ruteo del diseño en la FPGA. |
+| **VCD** | *Value Change Dump*: archivo de transiciones lógicas que puede visualizarse en GTKWave. |
+| **Testbench** | Banco de pruebas que genera estímulos y comprueba el comportamiento de un módulo. |
+| **Antirrebote (debounce)** | Tratamiento de las transiciones mecánicas de una tecla para evitar múltiples eventos no deseados. |
+| **Multiplexación de displays** | Técnica mediante la cual varios dígitos comparten líneas de segmentos y se habilitan secuencialmente. |
+| **RCO** | *Ripple Carry Output*: salida de acarreo terminal de un contador integrado. |
+
+## 2. Introducción
+
+El diseño digital sincrónico permite implementar sistemas secuenciales cuyo comportamiento se organiza alrededor de una señal de reloj. Los lenguajes de descripción de hardware y las herramientas de diseño electrónico asistido por computadora facilitan la especificación, simulación, síntesis y posterior implementación de estos sistemas en dispositivos programables.
+
+Este proyecto desarrolla una **calculadora digital** sobre una FPGA **Tang Nano 9K**. El sistema solicitado debe capturar dos números decimales positivos de al menos tres cifras a través de un teclado hexadecimal, realizar su resta mediante operaciones de suma y complemento a la base y desplegar los operandos y el resultado, incluido el signo, en cuatro dígitos de siete segmentos. El reloj de referencia de la FPGA es de **27 MHz**.
+
+El diseño se organiza en tres subsistemas: lectura del teclado mecánico, control y operación aritmética, y visualización multiplexada. Su verificación comprende simulaciones a nivel RTL y, según el enunciado, comprobaciones de temporizado posteriores a síntesis y a colocación y ruteo.
+
+Adicionalmente, el proyecto contempla tres ejercicios con circuitos integrados: contadores sincrónicos en cascada, contadores de cuatro bits en configuraciones sincrónica y asincrónica, y cerrojos SR y D. Estos experimentos permiten relacionar el comportamiento de los dispositivos secuenciales con mediciones realizadas mediante un osciloscopio con capacidad de analizador lógico.
+
+## 3. Objetivos
+
+### 3.1. Objetivo general
+
+Desarrollar y verificar un sistema digital sincrónico descrito en SystemVerilog e implementable en una FPGA, integrando captura de datos, control aritmético y visualización multiplexada.
+
+### 3.2. Objetivos específicos
+
+- Describir e integrar los subsistemas de teclado, control aritmético y visualización.
+- Capturar y sincronizar entradas externas, contemplando el rebote de un teclado mecánico.
+- Implementar una resta aritmética mediante suma en complemento a la base, sin emplear el operador `-` en el bloque aritmético.
+- Convertir datos binarios a BCD con el código basado en ROM proporcionado en el curso.
+- Controlar cuatro displays de siete segmentos mediante un sistema de refresco basado en el código obligatorio de referencia.
+- Elaborar bancos de pruebas y recopilar evidencias RTL, post-síntesis y post-PnR.
+- Construir y evaluar los circuitos de los ejercicios 5.1, 5.2 y 5.3 con instrumentos de laboratorio.
+- Coordinar el desarrollo del grupo mediante un repositorio y control de versiones.
+
+## 4. Desarrollo
+
+En esta sección se presentan los requisitos, la organización del equipo y la arquitectura de la calculadora. Se distinguen los módulos ya verificados de aquellos cuyos resultados todavía deben incorporarse.
+
+### 4.1. Requerimientos y alcance
+
+| Requisito | Especificación del enunciado | Estado documentado |
+|---|---|---|
+| Plataforma | Tang Nano 9K | Seleccionada |
+| Lenguaje | SystemVerilog | Utilizado en visualización |
+| Reloj del sistema | 27 MHz, reloj único | Implementación integral pendiente de verificar |
+| Entrada | Teclado hexadecimal para dos números decimales positivos de al menos tres dígitos | Integración pendiente de documentar |
+| Operación | Resta mediante complemento a la base, sin operador `-` | Pendiente de documentar por Óscar |
+| Salida | Cuatro displays de siete segmentos, resultado con signo | Subsistema probado en RTL |
+| Antirrebote | Bloque proporcionado por el curso, obligatorio | Pendiente de confirmar integración |
+| Conversión BCD | Código proporcionado en EDA Playground, obligatorio | Utilizado y probado en RTL |
+| Refresco | Diseño proporcionado como referencia en el curso, obligatorio | Adaptado y probado en RTL |
+| Verificación | RTL, post-síntesis y post-PnR por subsistema | RTL de visualización realizado; resto pendiente |
+| Experimentos | Ejercicios 5.1, 5.2 y 5.3 | Documentación experimental pendiente |
+
+> **Nota sobre el enunciado:** aunque en algunos pasajes del apartado 4 se emplea el término «suma» para describir el subsistema aritmético, la operación requerida explícitamente en el problema y en el apartado 4.2 es la **resta** por complemento a la base.
+
+La evaluación indicada en el documento oficial asigna **75 %** a la sección de diseño y **25 %** a los ejercicios prácticos. Los requisitos de reutilización del bloque antirrebote, el conversor BCD y el diseño de refresco son obligatorios y tienen penalizaciones descritas en el enunciado si se incumplen.
+
+### 4.2. Organización y responsabilidades
+
+#### 4.2.1. Distribución del trabajo
+
+| Integrante | Responsabilidad de la calculadora | Ejercicios prácticos |
+|---|---|---|
+| **Luis Gabriel** | Lectura del teclado, barrido, sincronización, antirrebote y decodificación de teclas. | Principal responsable del 5.3: cerrojos SR y D. |
+| **Óscar** | FSM, registros de operandos, aritmética por complemento e integración general. | Contador asincrónico del 5.2. |
+| **Nathan** | Conversor BCD, decodificación, multiplexación, displays y coordinación del flujo de síntesis/PnR. | Contador sincrónico del 5.2. |
+| **Equipo** | Integración, distribución de GPIO, pruebas de sistema, documentación y defensa. | Ejercicio 5.1 y revisión de mediciones y respuestas. |
+
+#### 4.2.2. Estructura del repositorio
+
+Estructura de trabajo acordada; los archivos de los demás subsistemas podrán incorporarse o ajustarse durante la integración:
+
+```text
+Calculadora/
+├── README.md
+├── doc/
+├── imagenes/
+│   ├── diagramas/
+│   ├── simulaciones/
+│   ├── sintesis/
+│   └── montaje/
+└── src/
+    ├── build/
+    │   ├── Makefile
+    │   └── bcdtable.txt
+    ├── constr/
+    │   └── calculadora.cst
+    ├── design/
+    │   ├── rom_reg.sv
+    │   ├── bcd_converter.sv
+    │   ├── disp_hex_mux.sv
+    │   ├── seven_seg_defs.sv
+    │   ├── display_top.sv
+    │   └── ... otros módulos del grupo
+    └── sim/
+        ├── bcd_converter_tb.sv
+        ├── disp_hex_mux_tb.sv
+        ├── display_top_tb.sv
+        └── ... otros bancos de pruebas
+```
+
+> **Pendiente:** verificar nombres de todos los archivos antes de publicar la estructura definitiva. Las carpetas de imágenes pueden estar vacías hasta que se incorporen las evidencias.
+
+### 4.3. Descripción general del funcionamiento y ruta de datos
+
+La arquitectura global propuesta se organiza de la siguiente manera:
+
+```text
+Teclado hexadecimal
+        |
+        v
+Captura / sincronización / antirrebote (Luis Gabriel)
+        |
+        v
+Control FSM + registros de operandos (Óscar)
+        |
+        v
+Resta mediante suma en complemento a la base (Óscar)
+        |
+        v
+Selección del dato a desplegar y signo (integración)
+        |
+        v
+Conversor ROM binario -> BCD (Nathan)
+        |
+        v
+Preparación de signo, centenas, decenas y unidades (Nathan)
+        |
+        v
+Multiplexor y decodificador de segmentos (Nathan)
+        |
+        v
+Cuatro dígitos de siete segmentos
+```
+
+Este esquema representa la **interfaz prevista**, no una afirmación de que el sistema completo ya haya sido integrado o medido físicamente.
+
+<!-- PENDIENTE - GRUPO: agregar el diagrama definitivo de bloques y la ruta de datos; guardar imagen en imagenes/diagramas/. -->
+
+### 4.4. Subsistema de lectura del teclado — Luis Gabriel
+
+**Estado:** pendiente de incorporar evidencias e información técnica del responsable.
+
+**Requisitos del curso:** matriz hexadecimal; tratamiento de rebotes y sincronización de entradas; reconocimiento de teclas; registro de operandos conforme a la interfaz del controlador; reutilización del módulo antirrebote proporcionado.
+
+**Completar en esta sección:**
+
+- Topología real del teclado y resistencias pull-up/pull-down verificadas.
+- Algoritmo de barrido, identificación de fila/columna y asignación de teclas de función.
+- Diagrama de bloques y puertos (`key_valid`, `key_code` u otros nombres realmente utilizados).
+- Política para teclas sostenidas y pulsaciones sucesivas.
+- Referencia del código obligatorio de antirrebote empleado.
+- Testbench, capturas GTKWave, resultados, incidencias y estado del montaje.
+
+<!-- PENDIENTE - LUIS GABRIEL: insertar descripción del código definitivo y evidencias; no afirmar resultados sin registros. -->
+
+### 4.5. Subsistema de control y aritmética — Óscar
+
+**Estado:** pendiente de incorporar evidencias e información técnica del responsable.
+
+El enunciado establece que la resta debe ejecutarse mediante suma en complemento a la base. Debe existir control sincrónico del ingreso del primer operando, el segundo operando y la presentación del resultado, incluyendo su signo.
+
+**Completar en esta sección:**
+
+- Diagrama de estados de la FSM, estados y condiciones de transición.
+- Ruta de datos: registros A/B, almacenamiento, selección del dato a mostrar y resultado.
+- Representación numérica y anchura de los operandos y del resultado.
+- Procedimiento real de resta por complemento, sin utilizar `-` en el bloque aritmético.
+- Manejo de magnitud y signo, incluido el caso del cero.
+- Puertos y protocolo de comunicación con teclado y display.
+- Pruebas de control, cálculos de referencia y evidencia de integración.
+
+<!-- PENDIENTE - ÓSCAR: diagramas FSM, datapath, código, simulaciones, mediciones y resultados. -->
+
+### 4.6. Subsistema de visualización — Nathan
+
+**Estado:** simulación RTL y síntesis de `display_top` realizadas; integración física, PnR y temporizado pendientes.
+
+El subsistema recibe una **magnitud binaria de 10 bits** (`valor_bin[9:0]`) y una señal independiente de signo (`signo`). Esta interfaz se empleó en las pruebas del módulo y deberá conciliarse con el controlador final. Para representar números decimales de tres cifras, se utiliza una salida **BCD de 12 bits**, separada en centenas, decenas y unidades.
+
+#### 4.6.1. Conversión binaria a BCD
+
+Se utilizó la arquitectura proporcionada en EDA Playground, compuesta por:
+
+- `rom_reg.sv`: ROM de consulta inicializada con `$readmemh`.
+- `bcd_converter.sv`: módulo parametrizable que conecta la entrada binaria con la ROM.
+- `bcdtable.txt`: tabla ampliada a 1024 posiciones de 12 bits; los valores de 0 a 999 corresponden a sus representaciones BCD. Las posiciones de 1000 a 1023 quedaron reservadas con valor cero en la tabla de trabajo.
+
+La instancia del conversor del subsistema usa `N = 10` y `M = 12`, **sin reemplazar la arquitectura ROM del profesor**. Por ejemplo, 123 decimal se representa en BCD como `0001 0010 0011`.
+
+#### 4.6.2. Preparación de los cuatro símbolos
+
+La visualización se organiza de izquierda a derecha como: **D3 = signo**, **D2 = centenas**, **D1 = decenas** y **D0 = unidades**. Se suprimen los ceros iniciales no significativos y se conserva el cero de unidades cuando el valor es 0.
+
+| Valor representado | `hex3` | `hex2` | `hex1` | `hex0` |
+|---|---|---|---|---|
+| 123 | F | 1 | 2 | 3 |
+| 45 | F | F | 4 | 5 |
+| −78 | A | F | 7 | 8 |
+| 0 | F | F | F | 0 |
+| −999 | A | 9 | 9 | 9 |
+
+En la adaptación del decodificador, el código hexadecimal `A` se utiliza para **signo negativo** y `F` para **posición apagada**.
+
+#### 4.6.3. Refresco y multiplexación
+
+El módulo `disp_hex_mux.sv` conserva el contador y la selección mediante los dos bits más significativos, a partir de la referencia proporcionada por el curso. Su versión adaptada permite configurar el ancho del contador como parámetro. En las simulaciones se utilizó `N = 5` y para la implementación se definió `N = 18`.
+
+A 27 MHz, con `N = 18`, el barrido completo de las cuatro posiciones se repite aproximadamente **103 veces por segundo**. Los códigos originales `an` y `sseg` son activos en bajo; el módulo de integración invierte las señales necesarias para obtener `dig_sel[3:0]` y `seg[6:0]` activos en alto, previstos para displays de cátodo común con transistores NPN de selección.
+
+#### 4.6.4. Hardware de visualización
+
+Se identificó físicamente un display de cuatro dígitos modelo **5643AS-1**, de cátodo común. El montaje previsto utiliza cuatro transistores NPN **2N2222** para seleccionar los cátodos individuales y resistencias limitadoras en las siete líneas compartidas de segmentos.
+
+| Señal | Segmento / posición | Pin del display según el diagrama aportado |
+|---|---|---:|
+| `seg[6]` | a | 11 |
+| `seg[5]` | b | 7 |
+| `seg[4]` | c | 4 |
+| `seg[3]` | d | 2 |
+| `seg[2]` | e | 1 |
+| `seg[1]` | f | 10 |
+| `seg[0]` | g | 5 |
+| `dig_sel[3]` | D3 / dígito izquierdo / signo | 12 |
+| `dig_sel[2]` | D2 / centenas | 9 |
+| `dig_sel[1]` | D1 / decenas | 8 |
+| `dig_sel[0]` | D0 / unidades, dígito derecho | 6 |
+
+**Montaje pendiente:** la tabla relaciona las señales con las terminales identificadas en la imagen del datasheet aportado por el equipo; debe verificarse la orientación del componente y la identificación eléctrica de terminales antes de energizarlo. Se propusieron inicialmente resistencias de **390 Ω por segmento** y **1.2 kΩ por base**; estos valores todavía requieren validación de corriente, tensión y brillo en el circuito real.
+
+<!-- PENDIENTE - NATHAN: insertar foto del display, diagrama eléctrico revisado y foto del montaje verificado. -->
+
+## 5. Simulación funcional del sistema
+
+### 5.1. Resultados RTL confirmados — visualización
+
+Las siguientes pruebas fueron ejecutadas en el entorno de trabajo y registradas mediante salidas de terminal y capturas de GTKWave:
+
+| Módulo o etapa | Casos / verificaciones | Errores | Resultado |
+|---|---:|---:|---|
+| Decodificador independiente de siete segmentos | 16 | 0 | Pruebas RTL superadas |
+| Conversor binario a BCD | 1000 | 0 | Pruebas RTL superadas para entradas 0–999 |
+| Multiplexor `disp_hex_mux.sv` | 5 | 0 | Selección y patrones comprobados |
+| Integración `display_top.sv` | 192 | 0 | Seis valores de visualización comprobados |
+
+Para la prueba integrada se utilizaron las magnitudes **123, 45, 78, 0, 999 y 999**, con la señal de signo configurada para mostrar `123`, `45`, `−78`, `0`, `−999` y `999`. La simulación integrada concluyó a **2011 ns** de tiempo simulado.
+
+En las formas de onda se verificó que la ROM entregó los valores BCD esperados y que el selector `dig_sel[3:0]` recorrió las posiciones `0001`, `0010`, `0100` y `1000`. Los patrones de segmentos cambiaron conforme al símbolo seleccionado.
+
+<!-- PENDIENTE: copiar las capturas reales del equipo e insertar, por ejemplo:
+![Conversión BCD en GTKWave](imagenes/simulaciones/bcd_converter.png)
+![Barrido de cuatro dígitos en GTKWave](imagenes/simulaciones/disp_hex_mux.png)
+![Integración display_top en GTKWave](imagenes/simulaciones/display_top.png)
+-->
+
+### 5.2. Verificaciones pendientes
+
+- **Luis Gabriel:** pruebas del teclado, eventos de tecla, sincronización y antirrebote.
+- **Óscar:** pruebas de FSM, almacenamiento de operandos, resta y control del resultado.
+- **Equipo:** secuencias completas desde el teclado hasta la visualización.
+- **Cada subsistema:** simulación con información de temporizado post-síntesis y post-PnR, según el enunciado.
+- **Visualización:** validación de cambio de dato en funcionamiento real, temporizado y montaje físico.
+
+> Las simulaciones RTL satisfactorias no sustituyen las verificaciones temporizadas ni las mediciones físicas.
+
+## 6. Análisis de recursos e implementación en FPGA
+
+### 6.1. Herramientas utilizadas
+
+| Herramienta | Uso |
+|---|---|
+| Icarus Verilog (`iverilog`, `vvp`) | Compilación y simulación RTL. |
+| GTKWave | Visualización de archivos VCD. |
+| Yosys | Síntesis para FPGA Gowin. |
+| nextpnr-gowin | Colocación y ruteo; aún pendiente de documentar para el sistema final. |
+| gowin_pack | Empaquetado del bitstream; pendiente. |
+| openFPGALoader | Programación de la Tang Nano 9K; pendiente. |
+| Git / GitHub | Control de versiones y documentación compartida. |
+
+### 6.2. Comandos de simulación
+
+Los siguientes comandos se ejecutan desde `src/build`, utilizando el Makefile del equipo y configurando sus variables según el banco de pruebas:
+
+```powershell
+make test TESTBENCH=../sim/bcd_converter_tb.sv TOP_TB=bcd_converter_tb
+make wv VCD_FILE=bcd_converter_tb.vcd
+
+make test TESTBENCH=../sim/disp_hex_mux_tb.sv TOP_TB=disp_hex_mux_tb
+make wv VCD_FILE=disp_hex_mux_tb.vcd
+
+make test TESTBENCH=../sim/display_top_tb.sv TOP_TB=display_top_tb
+make wv VCD_FILE=display_top_tb.vcd
+```
+
+La disponibilidad de `seven_seg_defs.sv` para el preprocesador se resolvió mediante la ruta de inclusión `-I../design` al compilar desde `src/build`.
+
+### 6.3. Síntesis con Yosys
+
+Se ejecutó `make synth` con **`display_top` como módulo principal**. El registro generado por Yosys reportó:
+
+| Magnitud de síntesis | Resultado |
+|---|---:|
+| Celdas totales | 748 |
+| Flip-flops (`DFFC`) | 18 |
+| Celdas ALU | 18 |
+| Señales (*wires*) | 691 |
+| Bits de señales | 950 |
+| Problemas del paso CHECK | 0 |
+| Memorias después del mapeo | 0 |
+
+El resultado de **cero memorias después del mapeo** es compatible con una ROM implementada mediante lógica combinacional, pero no demuestra por sí solo equivalencia funcional posterior a síntesis. Esa verificación sigue pendiente.
+
+<!-- PENDIENTE: añadir captura del resumen Yosys en imagenes/sintesis/ y evidencia post-síntesis. -->
+
+### 6.4. Incidencia de lectura de ROM
+
+La primera síntesis falló porque Yosys intentó leer el nombre de archivo predeterminado `dataFile` definido en `rom_reg.sv`. Durante las pruebas RTL, la instancia parametrizada utilizaba `bcdtable.txt` correctamente. Sin editar el HDL proporcionado, se creó una copia de la tabla en el directorio de construcción con el nombre predeterminado:
+
+```powershell
+Copy-Item .\bcdtable.txt .\dataFile
+make synth
+```
+
+Tras esta operación, Yosys completó la síntesis. Esta solución es **una medida de compatibilidad del flujo de construcción**: la tabla utilizada y la especialización de la ROM deberán continuar verificándose en el netlist resultante. También debe mantenerse la copia sincronizada si cambia la tabla original.
+
+### 6.5. Restricciones y montaje
+
+El grupo acordó una propuesta común de distribución de GPIO para teclado, display y reset, con reloj de **27 MHz en el pin 52**. Los pines de segmentos y selección del display se reservaron para Nathan; los demás, para el teclado y el control general. Antes de declarar el `.cst` definitivo, se deben comprobar los nombres de puertos del `top` integrado, la accesibilidad y tensión de cada GPIO, y el resultado de nextpnr.
+
+**Pendiente:** archivo `.cst` final validado, resultado PnR, reporte de temporizado, bitstream, pruebas físicas, fotografías y mediciones.
+
+## 7. Ejercicios prácticos
+
+El enunciado requiere el uso de un osciloscopio **Keysight DSO-X2002A** con puntas para analizador lógico de ocho canales digitales. Los apartados experimentales se dejan **pendientes de completar con evidencias**, según el estado confirmado para este README. Esto no presupone que no se haya trabajado previamente en alguno de ellos.
+
+### 7.1. Ejercicio 5.1 — Contadores sincrónicos integrados
+
+**Estado:** pendiente de documentar y verificar con evidencias actuales.  
+**Responsabilidad:** trabajo del equipo, de acuerdo con el cronograma.
+
+El ejercicio solicita conectar dos contadores **74LS163** (o alternativa aceptada indicada por el profesor) en cascada, generar su reloj desde la FPGA y comprobar el comportamiento mediante medición, incluyendo la salida RCO.
+
+**Espacio para incorporar:**
+
+- Fotografía y diagrama del montaje según la figura 2 del enunciado.
+- Frecuencia de reloj empleada y justificación.
+- Capturas del analizador lógico, propagación desde el flanco positivo y medida del retardo.
+- Análisis de RCO, entradas T/P (ENT/ENP), conexión en cascada y posibles fallas transitorias de acarreo.
+- Respuestas razonadas a los incisos **a–e** del apartado 5.1.
+
+<!-- PENDIENTE - EQUIPO: tablas de medidas, imágenes, respuestas y conclusiones verificadas de 5.1. -->
+
+### 7.2. Ejercicio 5.2 — Contadores construidos con circuitos integrados
+
+**Estado general:** pendiente de desarrollo y medición.  
+**Componentes especificados:** flip-flops **74HC74** y sumador **74HC283**.  
+**Requisito:** contador de cuatro bits en ambas modalidades y señal lógica de paso por el máximo de cuenta.
+
+#### 7.2.1. Contador asincrónico — Óscar
+
+<!-- PENDIENTE - ÓSCAR:
+- Diagrama de conexión de flip-flops.
+- Explicación de disparos y propagación entre etapas.
+- Señal de máximo de cuenta.
+- Capturas del analizador lógico y mediciones.
+- Problemas observados, respuestas y conclusiones.
+-->
+
+#### 7.2.2. Contador sincrónico — Nathan
+
+**Estado:** todavía no desarrollado; no existen resultados para presentar.
+
+**Espacio reservado para:**
+
+- Diagrama del contador de cuatro bits y explicación del uso de 74HC74 y 74HC283.
+- Tabla de estados o secuencia de conteo.
+- Señal que indica el paso por el máximo de cuenta.
+- Frecuencia de reloj y conexiones del montaje.
+- Capturas del analizador lógico y mediciones.
+- Análisis del comportamiento de la conmutación simultánea.
+
+<!-- PENDIENTE - NATHAN: incorporar diseño, esquema, mediciones y resultados reales. -->
+
+#### 7.2.3. Comparación de las dos modalidades — Óscar y Nathan
+
+<!-- PENDIENTE - ÓSCAR Y NATHAN:
+Responder, a partir de medidas:
+a) diferencias en las salidas observadas del conteo;
+b) problemas que puede presentar la opción asincrónica.
+Agregar tabla comparativa y capturas con las mismas condiciones de medición.
+-->
+
+### 7.3. Ejercicio 5.3 — Cerrojos SR y D — Luis Gabriel
+
+**Estado:** pendiente de desarrollo y medición.
+
+El apartado solicita implementar un **cerrojo SR positivo** con compuertas NAND **74HC00**, analizar su comportamiento condicionado por reloj y agregar lógica para transformarlo en un **cerrojo D**.
+
+**Espacio reservado para:**
+
+- Esquema del cerrojo SR (figura 3 del enunciado) y circuito construido.
+- Tabla de verdad y explicación de los casos Set, Reset y retención.
+- Interpretación de la combinación de entradas solicitada por el enunciado.
+- Diagrama de transformación a cerrojo D.
+- Capturas de mediciones con reloj, entradas y salidas.
+- Respuestas a los incisos **a–c** del apartado 5.3.
+
+<!-- PENDIENTE - LUIS GABRIEL: diseño, fotografías, mediciones, respuestas y conclusiones verificadas. -->
+
+## 8. Dificultades y problemas durante el trabajo
+
+| Incidencia | Causa observada | Acción y resultado |
+|---|---|---|
+| `make test` no encontraba el objetivo | Ejecución desde una carpeta sin el Makefile pertinente | Se ejecutaron los comandos desde `src/build`. |
+| Error de inclusión de `seven_seg_defs.sv` | Icarus Verilog no encontraba el archivo de macros | Se añadió la ruta de inclusión `-I../design` al comando de compilación; prueba del multiplexor completada. |
+| GTKWave no encontraba el VCD esperado | `VCD_FILE` aún apuntaba a otro banco de pruebas | Se seleccionó el archivo correcto con `make wv VCD_FILE=...`. |
+| Primer `make synth` falló | Yosys no podía abrir el nombre predeterminado `dataFile` para `$readmemh` | Se creó copia de `bcdtable.txt` como `dataFile`; síntesis completada. |
+| Advertencias de Icarus | Avisos sobre `always_*` y `$readmemh` | Las simulaciones RTL concluyeron sin errores en los casos comprobados; no se ha demostrado por ello equivalencia post-síntesis. |
+
+<!-- PENDIENTE - GRUPO: registrar otras incidencias del teclado, FSM, integración, PnR y experimentos cuando existan evidencias. -->
+
+## 9. Conclusiones
+
+### 9.1. Conclusiones parciales sustentadas por las pruebas disponibles
+
+El subsistema de visualización presentó el comportamiento esperado en las pruebas funcionales RTL realizadas. El conversor basado en ROM superó los **1000 casos** para valores de 0 a 999, mientras que las pruebas del multiplexor y de la integración permitieron comprobar la selección de dígitos, los espacios en blanco y la representación del signo negativo.
+
+La síntesis de `display_top` se completó mediante Yosys con **748 celdas** y **cero problemas reportados por CHECK**. El proceso también permitió detectar una incidencia asociada a la lectura de la tabla de inicialización de la ROM, solucionada en el entorno de construcción sin reemplazar los módulos originales proporcionados por el profesor.
+
+Estos resultados respaldan el avance del **subsistema de visualización**, pero **no permiten concluir todavía que la calculadora completa cumple los requisitos del proyecto**. La integración con el teclado y la operación aritmética, las verificaciones temporizadas, el PnR y las pruebas de hardware permanecen pendientes de documentación.
+
+### 9.2. Conclusiones finales del equipo
+
+<!-- PENDIENTE - EQUIPO:
+Incorporar conclusiones sobre captura de teclado, FSM, resta, integración total,
+resultados post-síntesis y post-PnR, montaje físico y ejercicios 5.1–5.3.
+Cada conclusión debe derivarse de pruebas, medidas u observaciones concretas.
+-->
+
+## 10. Referencias
+
+### 10.1. Bibliografía y recursos indicados en el enunciado
+
+1. Chacón-Rodríguez, A., y Chinchilla Quesada, J. (2026). *Proyecto corto 2: Diseño digital sincrónico en HDL*. EL-3307 Diseño Lógico, Escuela de Ingeniería Electrónica, Instituto Tecnológico de Costa Rica. [Documento del curso].
+2. Chu, P. P. (2018). *FPGA Prototyping by SystemVerilog Examples: Xilinx MicroBlaze MCS SoC Edition*. Wiley.
+3. House, A. (2009). *Hex Keypad Explanation*. https://www-ug.eecg.toronto.edu/msl/nios_devices/datasheets/hex_expl.pdf
+4. Medina, D. (2024). *Video tutorial para principiantes: flujo abierto para Tang Nano 9K*. https://www.youtube.com/watch?v=AKO-SaOM7BA
+5. Medina, D. (2024). *Wiki tutorial sobre el uso de la Tang Nano 9K y el flujo abierto de herramientas*. https://github.com/DJosueMM/open_source_fpga_environment/wiki
+6. Dally, W. J., y Harting, R. C. (2012). *Digital Design: A Systems Approach*. Cambridge University Press.
+
+### 10.2. Material técnico utilizado por el grupo
+
+- Ejemplos `rom_reg.sv`, `bcd_converter.sv`, `disp_hex_mux.sv` y `seven_seg_defs.sv`, proporcionados como material de referencia del curso a través de EDA Playground. **Pendiente:** añadir URL o identificación concreta de los ejemplos.
+- Hoja de datos del display **5643AS-1** consultada por el equipo. **Pendiente:** incorporar fabricante, URL del documento y revisión utilizados para confirmar el pinout.
+- Documentación de la **Tang Nano 9K** y de la familia FPGA Gowin. **Pendiente:** anotar las versiones de documentos empleadas para validar el archivo CST y las corrientes de GPIO.
+- Manual del **Keysight DSO-X2002A** compartido en TEC Digital. **Pendiente:** citar la edición utilizada y asociar las mediciones reales.
+
+---
+
+**Estado:** borrador de trabajo; completar apartados y evidencias pendientes antes de entregar.  
+**Nota editorial:** actualizar los estados de avance y sustituir los comentarios `PENDIENTE` por evidencias verificadas antes de la entrega del proyecto.
