@@ -424,7 +424,23 @@ El apartado solicita implementar un **cerrojo SR positivo** con compuertas NAND 
 - Esquema del cerrojo SR (figura 3 del enunciado) y circuito construido.
 <img width="288" height="199" alt="image" src="https://github.com/user-attachments/assets/05a3173a-b555-4e3d-bf6e-16495befc315" />
 
-- Tabla de verdad y explicación de los casos Set, Reset y retención.
+El cerrojo Set-Reset es un circuito capaz de almacenar un bit de manera secuencial. Donde este tiene dos entradas siendo estas S (Set) y R (Reset). El Set es la que define la salida en un y el Reset define la salida en 0. La salida es conocida como Q. 
+
+Para la construcción de este se necesitan 4 compuertas NAND indicadas de las compuertas NAND 74HC00.
+<img width="774" height="516" alt="image" src="https://github.com/user-attachments/assets/794b02d9-9bb9-4a3e-9b8c-388aff70e326" />
+
+Tenemos la tabla de verdad de este circuito que nos dice como funciona:
+| CLK | S | R | Q |
+|---|---|---|---|
+| 0 | X | X | Q(anterior) |
+| 1 | 0 | 0 | Q(anterior) |
+| 1 | 0 | 1 | 0 |
+| 1 | 1 | 0 | 1 |
+| 1 | 1 | 1 | Indeterminado |
+
+ Este circuito tiene la característica que puede mantener su estado anterior sin necesidad de que sus entradas cambien a 1. Si es necesario usar una señal de CLK debido a que si se encuentra esta en 0 las entradas no importan y se queda en su estado anterior. 
+ En el proyecto puede servir para formar circuitos de memoria ya que estos sirven para lógicas más complejas. 
+ - Tabla de verdad y explicación de los casos Set, Reset y retención.
 - Interpretación de la combinación de entradas solicitada por el enunciado.
 - Diagrama de transformación a cerrojo D.
 - Capturas de mediciones con reloj, entradas y salidas.
