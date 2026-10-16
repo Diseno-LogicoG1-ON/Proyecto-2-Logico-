@@ -426,8 +426,8 @@ El apartado solicita implementar un **cerrojo SR positivo** con compuertas NAND 
 
 El cerrojo Set-Reset es un circuito capaz de almacenar un bit de manera secuencial. Donde este tiene dos entradas siendo estas S (Set) y R (Reset). El Set es la que define la salida en un y el Reset define la salida en 0. La salida es conocida como Q. 
 
-Para la construcción de este se necesitan 4 compuertas NAND indicadas de las compuertas NAND 74HC00.
-<img width="724" height="466" alt="image" src="https://github.com/user-attachments/assets/794b02d9-9bb9-4a3e-9b8c-388aff70e326" />
+Para la construcción propuesta se necesitan 4 compuertas NAND indicadas de las compuertas NAND 74HC00.
+<img width="524" height="266" alt="image" src="https://github.com/user-attachments/assets/794b02d9-9bb9-4a3e-9b8c-388aff70e326" />
 
 Tenemos la tabla de verdad de este circuito que nos dice como funciona:
 | CLK | S | R | Q |
