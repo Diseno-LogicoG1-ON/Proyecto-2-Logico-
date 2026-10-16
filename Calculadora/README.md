@@ -422,6 +422,8 @@ El apartado solicita implementar un **cerrojo SR positivo** con compuertas NAND 
 **Espacio reservado para:**
 
 - Esquema del cerrojo SR (figura 3 del enunciado) y circuito construido.
+<img width="288" height="199" alt="image" src="https://github.com/user-attachments/assets/05a3173a-b555-4e3d-bf6e-16495befc315" />
+
 - Tabla de verdad y explicación de los casos Set, Reset y retención.
 - Interpretación de la combinación de entradas solicitada por el enunciado.
 - Diagrama de transformación a cerrojo D.
