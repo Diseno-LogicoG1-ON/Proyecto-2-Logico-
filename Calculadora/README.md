@@ -417,9 +417,9 @@ Agregar tabla comparativa y capturas con las mismas condiciones de medición.
 
 <img width="288" height="199" alt="image" src="https://github.com/user-attachments/assets/05a3173a-b555-4e3d-bf6e-16495befc315" />
 
-El cerrojo Set-Reset es un circuito capaz de almacenar un bit de manera secuencial. Donde este tiene dos entradas siendo estas S (Set) y R (Reset). El Set es la que define la salida en un y el Reset define la salida en 0. La salida es conocida como Q. 
+El cerrojo Set-Reset es un circuito capaz de almacenar un bit de manera secuencial. Donde este tiene dos entradas siendo estas S (Set) y R (Reset). El Set es la que define la salida en 1 y el Reset define la salida en 0. La salida es conocida como Q. 
 
-Para la construcción propuesta se necesitan 4 compuertas NAND indicadas de las compuertas NAND 74HC00.
+Para la construcción propuesta se necesitan 4 compuertas NAND del dispositivo 74HC00.
 <img width="500" height="266" alt="image" src="https://github.com/user-attachments/assets/794b02d9-9bb9-4a3e-9b8c-388aff70e326" />
 
 Tenemos la tabla de verdad de este circuito que nos dice como funciona:
@@ -431,7 +431,7 @@ Tenemos la tabla de verdad de este circuito que nos dice como funciona:
 | 1 | 1 | 0 | 1 |
 | 1 | 1 | 1 | Indeterminado |
 
-Este circuito tiene la característica que puede mantener su estado anterior sin necesidad de que sus entradas cambien a 1. Si es necesario usar una señal de CLK debido a que si se encuentra esta en 0 las entradas no importan y se queda en su estado anterior. En el proyecto puede servir para formar circuitos de memoria ya que estos sirven para lógicas más complejas. 
+Este circuito tiene la característica que puede mantener su estado anterior sin necesidad de que sus entradas cambien a 1. Sí es necesario usar una señal de CLK debido a que si se encuentra esta en 0 las entradas no importan y se queda en su estado anterior. En el proyecto puede servir para formar circuitos de memoria ya que estos sirven para lógicas más complejas. 
 Si S y R están en alto se produce una condición prohibida ya que ambas salidas toman el mismo valor mientras que sus entradas están activas, lo que provoca que no se pueda saber el estado final de Q. 
 
 Para la transformación de un SR a un cerrojo D:
