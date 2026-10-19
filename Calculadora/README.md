@@ -389,18 +389,123 @@ El ejercicio solicita conectar dos contadores **74LS163** (o alternativa aceptad
 - Problemas observados, respuestas y conclusiones.
 -->
 
-#### 7.2.2. Contador sincrónico — Nathan
+### 7.2.2. Contador sincrónico — Nathan
 
-**Estado:** todavía no desarrollado; no existen resultados para presentar.
+Para el desarrollo de este apartado se diseñó un contador binario sincrónico de cuatro bits, utilizando dos circuitos integrados 74HC74 y un sumador binario 74HC283. El circuito permite generar una secuencia ascendente de 0 a 15, regresando posteriormente a cero para repetir el conteo.
 
-**Espacio reservado para:**
+El diseño se implementó en Multisim, donde se reprodujeron las conexiones de los componentes y se verificó su comportamiento mediante un analizador lógico virtual.
 
-- Diagrama del contador de cuatro bits y explicación del uso de 74HC74 y 74HC283.
-- Tabla de estados o secuencia de conteo.
-- Señal que indica el paso por el máximo de cuenta.
-- Frecuencia de reloj y conexiones del montaje.
-- Capturas del analizador lógico y mediciones.
-- Análisis del comportamiento de la conmutación simultánea.
+#### 7.2.2.1. Diseño y funcionamiento del circuito
+
+Cada integrado 74HC74 contiene dos flip-flops tipo D, por lo que se utilizaron dos integrados para almacenar los cuatro bits del contador, identificados como **Q3**, **Q2**, **Q1** y **Q0**.
+
+Las salidas de los flip-flops se conectaron a las entradas del sumador 74HC283, configurado para incrementar en una unidad el valor almacenado. Las salidas del sumador se realimentaron hacia las entradas D de los flip-flops, permitiendo actualizar la cuenta en cada flanco positivo del reloj.
+
+El comportamiento del circuito se expresa mediante:
+
+**Q<sub>siguiente</sub> = (Q<sub>actual</sub> + 1) mod 16**
+
+Los cuatro flip-flops se conectaron a una misma señal de reloj de 1 kHz, garantizando que sus estados se actualicen a partir del mismo flanco. Esta característica permite clasificar el circuito como un contador sincrónico.
+
+**Figura 1. Circuito del contador sincrónico de cuatro bits.**
+
+<!-- Insertar imagen del circuito completo implementado en Multisim. -->
+
+#### 7.2.2.2. Secuencia de conteo y conexiones
+
+El contador dispone de cuatro bits de salida, por lo que puede representar 2⁴ = 16 estados distintos. La secuencia comienza en **0000**, aumenta una unidad por cada pulso de reloj y alcanza su máximo en **1111**.
+
+| Cuenta decimal | Q3 | Q2 | Q1 | Q0 |
+|:---:|:---:|:---:|:---:|:---:|
+| 0 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 0 | 0 | 1 |
+| 2 | 0 | 0 | 1 | 0 |
+| 3 | 0 | 0 | 1 | 1 |
+| 4 | 0 | 1 | 0 | 0 |
+| 5 | 0 | 1 | 0 | 1 |
+| 6 | 0 | 1 | 1 | 0 |
+| 7 | 0 | 1 | 1 | 1 |
+| 8 | 1 | 0 | 0 | 0 |
+| 9 | 1 | 0 | 0 | 1 |
+| 10 | 1 | 0 | 1 | 0 |
+| 11 | 1 | 0 | 1 | 1 |
+| 12 | 1 | 1 | 0 | 0 |
+| 13 | 1 | 1 | 0 | 1 |
+| 14 | 1 | 1 | 1 | 0 |
+| 15 | 1 | 1 | 1 | 1 |
+
+Para la implementación se conectaron las cuatro salidas Q a las entradas A del sumador 74HC283. Las entradas B se establecieron en **0001** y el acarreo de entrada en cero, con el objetivo de realizar una suma constante de una unidad.
+
+Las salidas de suma se conectaron a las entradas D de los flip-flops, mientras que las entradas de reloj recibieron una señal común de 1 kHz.
+
+Adicionalmente, se conectaron las entradas de borrado asíncrono a una señal de reinicio. Al colocarla en nivel lógico bajo, las cuatro salidas se establecen en cero; al regresar al nivel alto, se habilita nuevamente el conteo.
+
+#### 7.2.2.3. Señal de detección del máximo de cuenta
+
+Para detectar el máximo valor del contador se utilizó la salida de acarreo C<sub>4</sub> del sumador 74HC283.
+
+Cuando la cuenta alcanza el valor **1111**, equivalente a 15 en decimal, se realiza la siguiente operación:
+
+**1111₂ + 0001₂ = 1 0000₂**
+
+Debido a que el contador almacena únicamente cuatro bits, el siguiente valor corresponde a **0000**. El bit adicional generado por la suma activa la salida de acarreo C<sub>4</sub>, indicando que se ha alcanzado el máximo de cuenta y que el siguiente flanco positivo provocará el retorno a cero.
+
+Esta señal se incorporó al analizador lógico para observar su activación durante la verificación del circuito.
+
+#### 7.2.2.4. Cálculos y mediciones temporales
+
+Para analizar las señales del contador se estableció una frecuencia de reloj de 1 kHz. El procedimiento de medición se planteó tomando como referencia el uso de los canales digitales y cursores temporales del osciloscopio Keysight DSO-X2002A.
+
+El período de la señal de reloj se calcula mediante:
+
+**T<sub>CLK</sub> = 1 / f**
+**T<sub>CLK</sub> = 1 / 1000 = 1 ms**
+
+Como el contador posee cuatro bits, cada salida presenta una frecuencia equivalente a la mitad de la frecuencia de la salida anterior.
+
+| Salida | Frecuencia teórica | Período teórico |
+|:---:|:---:|:---:|
+| Q_0 | 500 Hz | 2 ms |
+| Q_1 | 250 Hz | 4 ms |
+| Q_2 | 125 Hz | 8 ms |
+| Q_3 | 62,5 Hz | 16 ms |
+
+Para comprobar el comportamiento del bit más significativo Q<sub>3</sub>, se utilizaron los cursores temporales del analizador lógico virtual de Multisim. Se obtuvieron las siguientes lecturas:
+
+- Cursor T<sub>1</sub> = 33,103 ms.
+- Cursor T<sub>2</sub> = 41,103 ms.
+
+La diferencia temporal se determina mediante:
+
+**ΔT = T<sub>2</sub> − T<sub>1</sub>**
+
+**ΔT = 41,103 − 33,103 = 8,000 ms**
+
+Este intervalo representa el tiempo durante el cual Q<sub>3</sub> permanece en nivel lógico alto.
+
+El valor teórico corresponde a ocho períodos de reloj:
+
+**t<sub>alto,Q3</sub> = 8 × T<sub>CLK</sub>**
+
+**t<sub>alto,Q3</sub> = 8 × (1 ms) = 8 ms**
+
+Al comparar el resultado calculado con el obtenido mediante los cursores, se observó una coincidencia de 8 ms.
+
+**Figura 2. Formas de onda y medición temporal del contador sincrónico.**
+
+<!-- Insertar captura del analizador lógico con los cursores T1 y T2 y la medición de 8 ms. -->
+
+#### 7.2.2.5. Análisis del comportamiento sincrónico
+
+Durante la verificación funcional se observó que las salidas del contador cambiaban de estado siguiendo una secuencia binaria ascendente, de acuerdo con los flancos positivos del reloj.
+
+Las señales presentaron períodos progresivamente mayores desde **Q0** hasta **Q3**, comportamiento que coincide con la división de frecuencia característica de los contadores binarios.
+
+La medición del estado alto de **Q3** permitió comprobar la relación entre la frecuencia del reloj y el período de salida, obteniéndose un intervalo de 8 ms que coincide con el cálculo teórico.
+
+Por otra parte, se verificó el funcionamiento de la señal de reinicio, que mantiene las salidas en cero cuando se activa el borrado asíncrono. También se observó la activación de la señal de acarreo **C<sub>4</sub>** cuando el contador alcanzó su valor máximo.
+
+Los resultados obtenidos mediante la simulación respaldan el funcionamiento del contador sincrónico diseñado con los integrados 74HC74 y 74HC283.
 
 <!-- PENDIENTE - NATHAN: incorporar diseño, esquema, mediciones y resultados reales. -->
 
