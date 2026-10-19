@@ -7,10 +7,10 @@ module generador_pulsos #(
     input  logic rst,
     output logic pulso_barrido
 );
-
+//32 bits del contador
     localparam integer CICLOS_POR_PULSO =
         CLK_HZ / BARRIDO_HZ;
-
+//Cuantos bits necesitamos para contar hasta CICLOS_POR_PULSO
     localparam integer ANCHO_CONTADOR =
         (CICLOS_POR_PULSO <= 1) ?
         1 : $clog2(CICLOS_POR_PULSO);
