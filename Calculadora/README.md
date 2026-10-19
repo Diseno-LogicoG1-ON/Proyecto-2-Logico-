@@ -393,7 +393,6 @@ El ejercicio solicita conectar dos contadores **74LS163** (o alternativa aceptad
 
 Para el desarrollo de este apartado se diseñó un contador binario sincrónico de cuatro bits, utilizando dos circuitos integrados 74HC74 y un sumador binario 74HC283. El circuito permite generar una secuencia ascendente de 0 a 15, regresando posteriormente a cero para repetir el conteo.
 
-El diseño se implementó en Multisim, donde se reprodujeron las conexiones de los componentes y se verificó su comportamiento mediante un analizador lógico virtual.
 
 #### 7.2.2.1. Diseño y funcionamiento del circuito
 
@@ -405,11 +404,14 @@ El comportamiento del circuito se expresa mediante:
 
 **Q<sub>siguiente</sub> = (Q<sub>actual</sub> + 1) mod 16**
 
+
 Los cuatro flip-flops se conectaron a una misma señal de reloj de 1 kHz, garantizando que sus estados se actualicen a partir del mismo flanco. Esta característica permite clasificar el circuito como un contador sincrónico.
 
 **Figura 1. Circuito del contador sincrónico de cuatro bits.**
 
-<!-- Insertar imagen del circuito completo implementado en Multisim. -->
+<img width="1047" height="347" alt="image" src="https://github.com/user-attachments/assets/eeeb0d6f-7d73-4536-a27c-3a02324b52b3" />
+
+
 
 #### 7.2.2.2. Secuencia de conteo y conexiones
 
@@ -436,9 +438,7 @@ El contador dispone de cuatro bits de salida, por lo que puede representar 2⁴ 
 
 Para la implementación se conectaron las cuatro salidas Q a las entradas A del sumador 74HC283. Las entradas B se establecieron en **0001** y el acarreo de entrada en cero, con el objetivo de realizar una suma constante de una unidad.
 
-Las salidas de suma se conectaron a las entradas D de los flip-flops, mientras que las entradas de reloj recibieron una señal común de 1 kHz.
-
-Adicionalmente, se conectaron las entradas de borrado asíncrono a una señal de reinicio. Al colocarla en nivel lógico bajo, las cuatro salidas se establecen en cero; al regresar al nivel alto, se habilita nuevamente el conteo.
+Las salidas de suma se conectaron a las entradas D de los flip-flops, mientras que las entradas de reloj recibieron una señal común de 1 kHz. De igual forma, se conectaron las entradas de borrado asíncrono a una señal de reinicio. Al colocarla en nivel lógico bajo, las cuatro salidas se establecen en cero; al regresar al nivel alto, se habilita nuevamente el conteo.
 
 #### 7.2.2.3. Señal de detección del máximo de cuenta
 
@@ -447,6 +447,7 @@ Para detectar el máximo valor del contador se utilizó la salida de acarreo C<s
 Cuando la cuenta alcanza el valor **1111**, equivalente a 15 en decimal, se realiza la siguiente operación:
 
 **1111₂ + 0001₂ = 1 0000₂**
+
 
 Debido a que el contador almacena únicamente cuatro bits, el siguiente valor corresponde a **0000**. El bit adicional generado por la suma activa la salida de acarreo C<sub>4</sub>, indicando que se ha alcanzado el máximo de cuenta y que el siguiente flanco positivo provocará el retorno a cero.
 
@@ -465,10 +466,10 @@ Como el contador posee cuatro bits, cada salida presenta una frecuencia equivale
 
 | Salida | Frecuencia teórica | Período teórico |
 |:---:|:---:|:---:|
-| Q_0 | 500 Hz | 2 ms |
-| Q_1 | 250 Hz | 4 ms |
-| Q_2 | 125 Hz | 8 ms |
-| Q_3 | 62,5 Hz | 16 ms |
+| Q0 | 500 Hz | 2 ms |
+| Q1 | 250 Hz | 4 ms |
+| Q2 | 125 Hz | 8 ms |
+| Q3 | 62,5 Hz | 16 ms |
 
 Para comprobar el comportamiento del bit más significativo Q<sub>3</sub>, se utilizaron los cursores temporales del analizador lógico virtual de Multisim. Se obtuvieron las siguientes lecturas:
 
@@ -511,12 +512,14 @@ Los resultados obtenidos mediante la simulación respaldan el funcionamiento del
 
 #### 7.2.3. Comparación de las dos modalidades — Óscar y Nathan
 
-<!-- PENDIENTE - ÓSCAR Y NATHAN:
-Responder, a partir de medidas:
-a) diferencias en las salidas observadas del conteo;
-b) problemas que puede presentar la opción asincrónica.
-Agregar tabla comparativa y capturas con las mismas condiciones de medición.
--->
+##### a) Diferencias en las salidas observadas del conteo
+
+La principal diferencia entre ambos contadores se encuentra en la forma en que cambian sus salidas. En el contador asíncrono, los flip-flops no cambian de estado al mismo tiempo, como se pudo comprobar anteriormente; ya que cada uno depende de la salida del anterior, provocando pequeños retardos entre los cambios de los bits, lo que puede generar estados intermedios durante la cuenta. Mientras que, en el contador síncrono, todos los flip-flops reciben la misma señal de reloj, por lo que sus salidas cambian prácticamente al mismo tiempo, permitiendo obtener una cuenta más estable y reduciendo la aparición de estados intermedios no deseados.
+
+##### b) Problemas que puede presentar la opción asincrónica.
+
+El principal problema del contador asíncrono es la acumulación de retardos de propagación, debido a que cada flip-flop depende del cambio de estado del anterior. Esto puede provocar que aparezcan valores incorrectos de manera momentánea durante las transiciones de la cuenta. Además, estos retardos pueden generar señales falsas al utilizar compuertas para detectar determinados valores, como el máximo de cuenta. También limitan la velocidad máxima de funcionamiento del contador, por lo que esta configuración puede resultar menos conveniente en circuitos que requieren mayor rapidez y precisión.
+
 
 ### 7.3. Ejercicio 5.3 — Cerrojos SR y D — Luis Gabriel
 
