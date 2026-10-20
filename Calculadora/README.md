@@ -381,13 +381,50 @@ El ejercicio solicita conectar dos contadores **74LS163** (o alternativa aceptad
 
 #### 7.2.1. Contador asincrónico — Óscar
 
-<!-- PENDIENTE - ÓSCAR:
-- Diagrama de conexión de flip-flops.
-- Explicación de disparos y propagación entre etapas.
-- Señal de máximo de cuenta.
-- Capturas del analizador lógico y mediciones.
-- Problemas observados, respuestas y conclusiones.
--->
+##### Diseño y funcionamiento
+
+El contador asincrónico de cuatro bits permite representar una secuencia binaria de 16 estados, desde **0000 hasta 1111**. Después del valor máximo, el conteo retorna a **0000**.
+
+En esta configuración, el reloj externo controla únicamente la primera etapa. Las etapas siguientes reciben su señal de reloj de una salida de la etapa anterior. Por ello, los cambios se propagan sucesivamente a través de los flip-flops.
+
+Para implementar el conteo con flip-flops tipo D, cada etapa puede configurarse para alternar su estado conectando su entrada D a su salida complementada. En una configuración ascendente con flip-flops de flanco positivo, el reloj de cada etapa posterior se conecta a la salida complementada de la etapa anterior. Esta conexión permite que el siguiente bit cambie cuando el bit anterior pasa de uno a cero.
+
+##### División de frecuencia
+
+Cada etapa divide entre dos la frecuencia recibida. Por tanto, las frecuencias esperadas son:
+
+| Salida | Frecuencia |
+|---|---|
+| Q0 | fCLK / 2 |
+| Q1 | fCLK / 4 |
+| Q2 | fCLK / 8 |
+| Q3 | fCLK / 16 |
+
+Si se utiliza un reloj de **1 kHz**, los períodos teóricos son **2 ms, 4 ms, 8 ms y 16 ms**, respectivamente. Estos valores son referencias de cálculo y deben compararse con las mediciones del circuito.
+
+##### Retardos de propagación
+
+Los cambios de las salidas no ocurren simultáneamente. Cada flip-flop introduce un retardo entre el flanco recibido y la actualización de su salida, por lo que el tiempo necesario para estabilizar la cuenta depende de cuántas etapas deban cambiar.
+
+Por ejemplo, durante la transición de **0111 a 1000**, pueden aparecer momentáneamente los estados **0110**, **0100** y **0000**, antes de alcanzarse el valor final. Estos estados transitorios son consecuencia de la propagación entre etapas y no representan cuentas adicionales estables.
+
+Para observar este efecto se requiere ampliar la escala temporal alrededor de una transición. Una vista general permite comprobar la secuencia de conteo, pero puede ocultar los retardos entre bits.
+
+##### Detección del máximo de cuenta
+
+El valor máximo corresponde al estado **1111**. Su condición lógica se expresa como:
+
+**MAX = Q3 · Q2 · Q1 · Q0**
+
+Esta expresión indica que la señal de máximo debe activarse cuando los cuatro bits están en uno. La implementación utilizada para obtener esta señal debe identificarse en el esquema del circuito.
+
+Debido a los retardos del contador y de la lógica de detección, también debe comprobarse si aparecen pulsos transitorios durante los cambios de cuenta.
+
+##### Análisis
+
+El contador asincrónico permite realizar el conteo binario mediante etapas conectadas en cascada. Su principal limitación es la acumulación de retardos de propagación, que produce estados intermedios antes de estabilizar las salidas.
+
+Por esta razón, la comprobación debe incluir tanto la secuencia estable de 0 a 15 como el comportamiento temporal durante las transiciones. También deben verificarse el reinicio y la señal de máximo de cuenta.
 
 ### 7.2.2. Contador sincrónico — Nathan
 
