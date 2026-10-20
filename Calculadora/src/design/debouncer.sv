@@ -66,7 +66,10 @@ module DeBounce
 //// counter control
     always_ff @(posedge clk)
         begin
-            if(q_reg[N-1] == 1'b1)
+            // Prioridad de reset, tambien para el registro de salida.
+            if (n_reset == 1'b0)
+                DB_out <= 1'b0;
+            else if(q_reg[N-1] == 1'b1)
                 DB_out <= DFF2;
             else
                 DB_out <= DB_out;

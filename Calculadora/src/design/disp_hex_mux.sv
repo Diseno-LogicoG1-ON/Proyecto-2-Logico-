@@ -26,7 +26,8 @@ module disp_hex_mux #(         // f_refresh= 103Hz por digito
     // REGISTRO DEL CONTADOR
     // -----------------------------------
 
-    always_ff @(posedge clk, posedge reset)
+    // Reset sincronico: solo se atiende en el flanco del reloj.
+    always_ff @(posedge clk)
         if (reset)
             q_reg <= 0;
         else

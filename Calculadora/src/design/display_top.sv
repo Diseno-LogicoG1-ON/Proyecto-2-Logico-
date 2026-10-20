@@ -105,7 +105,17 @@ module display_top #(
     // Display catdo comun + NPN
     // ---------------------------------------
 
-    assign dig_sel = ~an_original;
-    assign seg = ~sseg_original[6:0];
+    // Registrar juntos seleccion y segmentos evita desalinearlos.
+    // Se publica la decodificacion del ciclo anterior: latencia de un ciclo.
+    // Durante reset se apagan todos los digitos y segmentos.
+    always_ff @(posedge clk) begin
+        if (reset) begin
+            dig_sel <= 4'b0000;
+            seg     <= 7'b0000000;
+        end else begin
+            dig_sel <= ~an_original;
+            seg     <= ~sseg_original[6:0];
+        end
+    end
 
 endmodule

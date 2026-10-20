@@ -19,6 +19,20 @@ module display_top_tb #(
     integer i;
 
     logic [1:0] selector;
+    logic [4:0] cuenta_referencia;
+    logic [1:0] selector_registrado;
+    logic [10:0] salida_anterior;
+
+    // Modelo temporal independiente del contador interno del DUT.
+    always @(posedge clk) begin
+        if (reset) begin
+            cuenta_referencia <= 0;
+            selector_registrado <= 0;
+        end else begin
+            selector_registrado <= cuenta_referencia[4:3];
+            cuenta_referencia <= cuenta_referencia + 1'b1;
+        end
+    end
     logic [3:0] simbolo_esperado;
     logic [3:0] seleccion_esperada;
     logic [6:0] segmentos_esperados;
@@ -80,11 +94,13 @@ module display_top_tb #(
         begin
             @(negedge clk);
 
+            salida_anterior = {dig_sel, seg};
             valor_bin = numero;
             signo = negativo;
-
-            // Esperar estabilizacion combinacional
+            // Cambiar el dato entre flancos no debe cambiar las salidas.
             #1;
+            if ({dig_sel, seg} !== salida_anterior)
+                $fatal(1, "Display cambio sin flanco de reloj");
 
             // Revisar un ciclo completo de barrido
             for (i = 0; i < 32; i = i + 1) begin
@@ -92,7 +108,7 @@ module display_top_tb #(
                 @(negedge clk);
                 #1;
 
-                selector = dut.u_mux.q_reg[4:3];
+                selector = selector_registrado;
 
                 case (selector)
                     2'b00: begin
@@ -182,6 +198,20 @@ module display_top_tb #(
         // Mayor resultado positivo
         probar_numero(10'd999, 1'b0,
                      4'hF, 4'h9, 4'h9, 4'h9);
+
+        // Reset aplicado fuera del flanco: conserva la salida hasta clk.
+        @(negedge clk);
+        salida_anterior = {dig_sel, seg};
+        if (dig_sel === 4'b0000)
+            $fatal(1, "La prueba de reset requiere un digito activo");
+        reset = 1;
+        #1;
+        if ({dig_sel, seg} !== salida_anterior)
+            $fatal(1, "Reset de display respondio asincronicamente");
+        @(posedge clk); #1;
+        if ({dig_sel, seg} !== 11'b0)
+            $fatal(1, "Reset sincronico no apago el display");
+        $display("[PASS][display_top] entradas estables entre flancos, latencia de un ciclo y reset sincronico");
 
         $display("----------------------------");
         $display("Verificaciones: %0d", pruebas);

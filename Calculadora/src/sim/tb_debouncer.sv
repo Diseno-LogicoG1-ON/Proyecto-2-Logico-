@@ -48,8 +48,9 @@ module tb_DeBounce #(
         n_reset = 0;
         button_in = 0;
 
-        // Nota: el modulo original NO reinicia DB_out.
-        // Por eso no comprobamos su valor inmediatamente despues del reset.
+        // El reset de salida ahora es sincronico y tiene prioridad.
+        @(posedge clk); #1;
+        verificar("Salida inicial tras reset sincronico", 1'b0);
         #100;
         n_reset = 1;
 
@@ -73,6 +74,16 @@ module tb_DeBounce #(
         // Mantener el boton presionado hasta superar el debounce.
         #24900;
         verificar("Boton presionado estable", 1'b1);
+
+        // Reset con salida alta: no debe actuar hasta el proximo flanco.
+        @(negedge clk); n_reset = 0;
+        #1;
+        verificar("Antes del flanco, reset no altera salida alta", 1'b1);
+        @(posedge clk); #1;
+        verificar("En el flanco, reset limpia la salida", 1'b0);
+        @(negedge clk); n_reset = 1;
+        #20000;
+        verificar("Pulsacion vuelve a calificarse despues del reset", 1'b1);
 
         // Rebotes al soltar el boton.
         button_in = 0;

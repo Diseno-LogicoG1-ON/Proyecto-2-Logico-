@@ -21,6 +21,7 @@ module disp_hex_mux_tb #(
     integer errores;
     integer pruebas;
     integer i;
+    logic [4:0] cuenta_anterior;
 
     // Instancia del modulo del profesor adaptado
     // N=5 permite acelerar la simulacion
@@ -119,6 +120,20 @@ module disp_hex_mux_tb #(
         // Regresar a D0
         #80;
         verificar(4'b1110, 7'b0000000);
+
+        // Comprobar que el reset no modifica el contador entre flancos.
+        @(negedge clk);
+        cuenta_anterior = dut.q_reg;
+        if (cuenta_anterior == 0)
+            $fatal(1, "Prueba de reset necesita contador distinto de cero");
+        reset = 1;
+        #1;
+        if (dut.q_reg !== cuenta_anterior)
+            $fatal(1, "El contador aun tiene reset asincronico");
+        @(posedge clk); #1;
+        if (dut.q_reg !== 5'd0)
+            $fatal(1, "El contador no se reinicia en el flanco");
+        $display("[PASS][disp_hex_mux] reset atendido solo en posedge clk");
 
         $display("---------------------------");
         $display("Pruebas realizadas: %0d", pruebas);
