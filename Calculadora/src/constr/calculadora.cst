@@ -44,7 +44,7 @@ IO_LOC  "columna[1]" 56;
 
 IO_LOC  "columna[2]" 57;
 
-IO_LOC  "columna[3]" 68;
+IO_LOC  "columna[3]" 36;
 
 IO_PORT "fila[3:0]" DRIVE=4 IO_TYPE=LVCMOS33;
 
