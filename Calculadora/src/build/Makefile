@@ -22,7 +22,7 @@ TESTBENCH = ../sim/top_tb.sv
 CONSTRAINTS = ../constr/calculadora.cst
 
 #el top se indica sin la extension .v, esto hace referencia al nombre que le pusieron al módulo y no al archivo en si.
-TOP_DESIGN = calculadora_top 
+TOP_DESIGN = top_calculadora
 TOP_TB = top_tb
 
 #nombre del vcd que va a generar el tb
