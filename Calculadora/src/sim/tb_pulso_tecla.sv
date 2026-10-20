@@ -17,8 +17,14 @@ module tb_pulso_tecla #(
     task automatic ciclo;
         @(posedge clk); #1;
     endtask
-    task automatic comprobar(input logic condicion, input string mensaje);
-        if (condicion !== 1'b1) $fatal(1, "%s", mensaje);
+    integer verificaciones = 0;
+    task automatic comprobar(input logic condicion, input string mensaje,
+                              input string esperado);
+        verificaciones = verificaciones + 1;
+        $display("[%s][pulso_tecla][%0d] t=%0t | esperado: %s | obtenido: tecla_valida=%b tecla=%h",
+                 (condicion === 1'b1) ? "PASS" : "FAIL", verificaciones,
+                 $time, esperado, tecla_valida, tecla);
+        if (condicion !== 1'b1) $fatal(1, "[pulso_tecla] %s", mensaje);
     endtask
     initial begin
         if (FINALIZAR) begin
@@ -28,31 +34,31 @@ module tb_pulso_tecla #(
 
         // 1. Reset y reposo: no hay eventos.
         ciclo();
-        comprobar(!tecla_valida && tecla == 0, "Reset");
+        comprobar(!tecla_valida && tecla == 0, "Reset", "!tecla_valida && tecla == 0");
         @(negedge clk); rst = 0;
-        ciclo(); comprobar(!tecla_valida, "Evento en reposo");
+        ciclo(); comprobar(!tecla_valida, "Evento en reposo", "!tecla_valida");
         // 2. Primera pulsacion: codigo capturado durante un ciclo.
         @(negedge clk); tecla_filtrada = 1;
-        ciclo(); comprobar(tecla_valida && tecla == 5, "Primera pulsacion");
+        ciclo(); comprobar(tecla_valida && tecla == 5, "Primera pulsacion", "tecla_valida && tecla == 5");
         // 3. Mantener la tecla no repite ni cambia el codigo capturado.
         @(negedge clk); codigo_tecla = 9;
         repeat (6) begin
             ciclo();
-            comprobar(!tecla_valida && tecla == 5, "Repeticion por tecla sostenida");
+            comprobar(!tecla_valida && tecla == 5, "Repeticion por tecla sostenida", "!tecla_valida && tecla == 5");
         end
         // 4. Soltar no genera evento; volver a pulsar si.
         @(negedge clk); tecla_filtrada = 0;
-        ciclo(); comprobar(!tecla_valida, "Evento al soltar");
+        ciclo(); comprobar(!tecla_valida, "Evento al soltar", "!tecla_valida");
         @(negedge clk); tecla_filtrada = 1;
-        ciclo(); comprobar(tecla_valida && tecla == 9, "Segunda pulsacion");
-        ciclo(); comprobar(!tecla_valida, "Pulso mayor a un ciclo");
+        ciclo(); comprobar(tecla_valida && tecla == 9, "Segunda pulsacion", "tecla_valida && tecla == 9");
+        ciclo(); comprobar(!tecla_valida, "Pulso mayor a un ciclo", "!tecla_valida");
         // 5. Reset tiene prioridad sobre una nueva pulsacion.
         @(negedge clk); tecla_filtrada = 0;
         ciclo();
         @(negedge clk); rst = 1; tecla_filtrada = 1;
-        ciclo(); comprobar(!tecla_valida && tecla == 0, "Prioridad de reset");
+        ciclo(); comprobar(!tecla_valida && tecla == 0, "Prioridad de reset", "!tecla_valida && tecla == 0");
 
-        $display("PASS: tb_pulso_tecla");
+        $display("[RESUMEN][pulso_tecla] verificaciones=%0d fallidas=0", verificaciones);
         pruebas_terminadas = 1'b1;
         if (FINALIZAR) $finish;
     end

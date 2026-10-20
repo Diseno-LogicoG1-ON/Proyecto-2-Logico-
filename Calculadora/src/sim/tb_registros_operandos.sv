@@ -56,6 +56,9 @@ module tb_registros_operandos #(
         input logic [1:0] ca_esperada,
         input logic [1:0] cb_esperada
     );
+        $display("[registros_operandos] %s | esperado: A=%0d B=%0d cifras_A=%0d cifras_B=%0d | obtenido: A=%0d B=%0d cifras_A=%0d cifras_B=%0d",
+                 nombre, a_esperado, b_esperado, ca_esperada, cb_esperada,
+                 operando_a, operando_b, cantidad_a, cantidad_b);
         if (operando_a !== a_esperado ||
             operando_b !== b_esperado ||
             cantidad_a !== ca_esperada ||

@@ -65,8 +65,8 @@ module disp_hex_mux_tb #(
             else begin
 
                 $display(
-                    "OK: an=%b seg=%b",
-                    an, sseg[6:0]
+                    "[PASS][disp_hex_mux] esperado: an=%b seg=%b | obtenido: an=%b seg=%b",
+                    an_esperado, seg_esperado, an, sseg[6:0]
                 );
 
             end

@@ -31,11 +31,14 @@ module tb_nucleo_oscar #(
     task automatic verificar_resultado(input string nombre,
         input logic [9:0] magnitud_esperada, input logic signo_esperado);
         esperar_resultado();
+        $display("[nucleo_oscar] %s | esperado: magnitud=%0d signo=%b estado=4 | obtenido: magnitud=%0d signo=%b estado=%0d",
+                 nombre, magnitud_esperada, signo_esperado,
+                 valor_mostrar, signo_mostrar, estado_debug);
         if (valor_mostrar !== magnitud_esperada ||
             signo_mostrar !== signo_esperado || estado_debug !== 3'd4)
             $fatal(1, "%s: valor=%0d signo=%b estado=%0d", nombre,
                    valor_mostrar, signo_mostrar, estado_debug);
-        $display("PASS: %s", nombre);
+        $display("[PASS][nucleo_oscar] %s", nombre);
     endtask
     task automatic nueva;
         pulsar(4'hC);

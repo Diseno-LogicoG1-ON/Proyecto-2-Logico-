@@ -73,8 +73,8 @@ module bcd_converter_tb #(
                 i == 999) begin
 
                 $display(
-                    "Decimal=%0d Binario=%b BCD=%h",
-                    i, in, out
+                    "[bcd_converter] decimal=%0d binario=%b | esperado BCD=%h | obtenido BCD=%h",
+                    i, in, esperado, out
                 );
 
             end
