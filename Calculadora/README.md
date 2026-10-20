@@ -350,6 +350,8 @@ Tras esta operación, Yosys completó la síntesis. Esta solución es **una medi
 
 El grupo acordó una propuesta común de distribución de GPIO para teclado, display y reset, con reloj de **27 MHz en el pin 52**. Los pines de segmentos y selección del display se reservaron para Nathan; los demás, para el teclado y el control general. Antes de declarar el `.cst` definitivo, se deben comprobar los nombres de puertos del `top` integrado, la accesibilidad y tensión de cada GPIO, y el resultado de nextpnr.
 
+**Reset de la calculadora:** se utiliza el botón integrado **S1**, conectado al pin FPGA **3**, con `LVCMOS18` y pull-up. La entrada externa `reset` vale 0 al presionar y 1 al soltar; `top_calculadora` la invierte antes del sincronizador de dos etapas. El reset interno sigue siendo activo en alto y los registros lo atienden en el reloj de 27 MHz. El pin 69 deja de utilizarse para reset. No se requiere pulsador externo ni cablear S1 a 3,3 V. Después de cargar el bitstream, presionar y soltar S1 para inicializar la calculadora.
+
 **Pendiente:** archivo `.cst` final validado, resultado PnR, reporte de temporizado, bitstream, pruebas físicas, fotografías y mediciones.
 
 ## 7. Ejercicios prácticos

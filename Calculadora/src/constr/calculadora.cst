@@ -1,8 +1,9 @@
 IO_LOC  "clk" 52;
 IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=UP;
 
-IO_LOC  "reset" 69;
-IO_PORT "reset" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+// Boton S1 integrado: pin 3, activo en bajo, banco de 1.8 V.
+IO_LOC  "reset" 3;
+IO_PORT "reset" IO_TYPE=LVCMOS18 PULL_MODE=UP;
 
 IO_LOC  "seg[6]" 25;
 

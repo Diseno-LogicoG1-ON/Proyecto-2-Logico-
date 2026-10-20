@@ -1,7 +1,7 @@
 
 module top_calculadora (
     input  logic       clk,
-    input  logic       reset,
+    input  logic       reset, // S1: 0 al presionar, 1 al soltar (pin 3).
     input  logic [3:0] columna,
 
     output logic [3:0] fila,
@@ -43,7 +43,7 @@ module top_calculadora (
 
     sincronizador_reset u_reset (
         .clk(clk),
-        .reset_externo(reset),
+        .reset_externo(~reset), // Convertir S1 a reset interno activo en alto.
         .reset_sincronizado(reset_sincronizado)
     );
 
