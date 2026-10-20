@@ -15,10 +15,10 @@ module DeBounce
 // debouncing period, and would check for the MSB bit of the N-bit counter
 // becoming "1". So, we use instead this formula
 // T= [2^(N-1)]/Fclk
-//   parameter N = 21 ;      // (2^ (21-1) )/ 27 MHz = 39 ms debounce time
+   parameter N = 21 ;      // (2^ (21-1) )/ 27 MHz = 39 ms debounce time
 //
 // Uncomment this N for real debouncing and comment following N definition
-  parameter N = 10 ;      // Using N=10 to shorten simulation
+  //parameter N = 10 ;      // Using N=10 to shorten simulation
 
 //
 ////---------------- internal variables ---------------
