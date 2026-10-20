@@ -1,5 +1,9 @@
 `timescale 1ns/1ps
-module tb_restador;
+module tb_restador #(
+    parameter FINALIZAR = 1 // 0 cuando se ejecuta dentro de top_tb.
+) (
+    output logic pruebas_terminadas = 1'b0
+);
     logic clk = 1'b0;
     logic rst = 1'b1;
     logic entrada_valida = 1'b0;
@@ -35,8 +39,10 @@ module tb_restador;
         $display("PASS: %s", nombre);
     endtask
     initial begin
-        $dumpfile("restador.vcd");
-        $dumpvars(0, tb_restador);
+        if (FINALIZAR) begin
+    $dumpfile("restador.vcd");
+            $dumpvars(0, tb_restador);
+        end
         repeat (2) @(negedge clk);
         rst = 1'b0;
         // Cinco resultados esperados explicitos; sin barrido ni aleatoriedad.
@@ -46,10 +52,11 @@ module tb_restador;
         caso("4. Maximo positivo", 999,  0,   999, 0,999);
         caso("5. Maximo negativo",   0,999,  -999, 1,999);
         $display("PASS: 5 casos dirigidos del restador");
-        $finish;
+        pruebas_terminadas = 1'b1;
+        if (FINALIZAR) $finish;
     end
     initial begin
         #100000;
-        $fatal(1, "Tiempo limite excedido");
+        if (!pruebas_terminadas) $fatal(1, "Tiempo limite excedido");
     end
 endmodule

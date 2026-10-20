@@ -55,7 +55,7 @@ bitstream: ${PROYECT}_pnr.json
 #	@vvp ${PROYECT}_test.o 
 # Generar VCD con Icarus Verilog
 test: ${SOURCES} ${TESTBENCH}
-	@iverilog -g2012 -I../design -o ${PROYECT}_test.o -s ${TOP_TB} ${TESTBENCH} ${SOURCES} 
+	@iverilog -g2012 -I../design -I../sim -o ${PROYECT}_test.o -s ${TOP_TB} ${TESTBENCH} ${SOURCES}
 	@vvp ${PROYECT}_test.o
 
 #Visualizar los diagramas de tiempo con GTKWave

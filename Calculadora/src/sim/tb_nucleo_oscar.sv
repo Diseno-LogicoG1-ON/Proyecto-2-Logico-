@@ -1,5 +1,9 @@
 `timescale 1ns/1ps
-module tb_nucleo_oscar;
+module tb_nucleo_oscar #(
+    parameter FINALIZAR = 1 // 0 cuando se ejecuta dentro de top_tb.
+) (
+    output logic pruebas_terminadas = 1'b0
+);
     logic clk = 0, rst = 1, tecla_valida = 0;
     logic [3:0] tecla = 0;
     logic [9:0] valor_mostrar, operando_a, operando_b;
@@ -44,8 +48,10 @@ module tb_nucleo_oscar;
     endtask
 
     initial begin
-        $dumpfile("nucleo_oscar.vcd");
-        $dumpvars(0, tb_nucleo_oscar);
+        if (FINALIZAR) begin
+    $dumpfile("nucleo_oscar.vcd");
+            $dumpvars(0, tb_nucleo_oscar);
+        end
         repeat (2) @(negedge clk); rst = 0;
 
         // Caso 1: 123 - 045. Incluye despliegue durante el ingreso.
@@ -99,10 +105,11 @@ module tb_nucleo_oscar;
         pulsar(2); pulsar(4'hA); pulsar(1); pulsar(4'hB);
         verificar_resultado("5. Cancelacion y nueva operacion 2 - 1", 1, 0);
         $display("PASS: 5 escenarios dirigidos del nucleo");
-        $finish;
+        pruebas_terminadas = 1'b1;
+        if (FINALIZAR) $finish;
     end
     initial begin
         #100000;
-        $fatal(1, "Tiempo limite excedido");
+        if (!pruebas_terminadas) $fatal(1, "Tiempo limite excedido");
     end
 endmodule

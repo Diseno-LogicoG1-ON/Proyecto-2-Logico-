@@ -1,8 +1,10 @@
 
 `timescale 1ns/1ps
 
-module tb_barrido_teclado (
-    output logic pruebas_terminadas
+module tb_barrido_teclado #(
+    parameter FINALIZAR = 1 // 0 cuando se ejecuta dentro de top_tb.
+) (
+    output logic pruebas_terminadas = 1'b0
 );
 
     // ==============================================
@@ -369,7 +371,10 @@ module tb_barrido_teclado (
                  pruebas_correctas + pruebas_fallidas);
         $display("====================================");
 
+        if (pruebas_fallidas != 0)
+            $fatal(1, "Fallo el banco de barrido");
         pruebas_terminadas = 1'b1;
+        if (FINALIZAR) $finish;
     end
 
 endmodule

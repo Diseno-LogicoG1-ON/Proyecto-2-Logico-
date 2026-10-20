@@ -1,5 +1,9 @@
 `timescale 1ns/1ps
-module tb_selector_visualizacion;
+module tb_selector_visualizacion #(
+    parameter FINALIZAR = 1 // 0 cuando se ejecuta dentro de top_tb.
+) (
+    output logic pruebas_terminadas = 1'b0
+);
     logic clk = 0;
     always #18.5185 clk = ~clk; // Aproximadamente 27 MHz.
 
@@ -19,8 +23,10 @@ module tb_selector_visualizacion;
         if (condicion !== 1'b1) $fatal(1, "%s", mensaje);
     endtask
     initial begin
-        $dumpfile("selector_visualizacion.vcd");
-        $dumpvars(0, tb_selector_visualizacion);
+        if (FINALIZAR) begin
+    $dumpfile("selector_visualizacion.vcd");
+            $dumpvars(0, tb_selector_visualizacion);
+        end
 
         // 1. Reset.
         ciclo();
@@ -49,10 +55,11 @@ module tb_selector_visualizacion;
         comprobar({valor_mostrar, signo_mostrar, mostrando_resultado} == 0, "Seleccion invalida");
 
         $display("PASS: tb_selector_visualizacion");
-        $finish;
+        pruebas_terminadas = 1'b1;
+        if (FINALIZAR) $finish;
     end
     initial begin
         #100000;
-        $fatal(1, "Tiempo limite excedido");
+        if (!pruebas_terminadas) $fatal(1, "Tiempo limite excedido");
     end
 endmodule

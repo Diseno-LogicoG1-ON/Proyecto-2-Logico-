@@ -1,6 +1,10 @@
 `timescale 1ns/1ps
 
-module disp_hex_mux_tb;
+module disp_hex_mux_tb #(
+    parameter FINALIZAR = 1 // 0 cuando se ejecuta dentro de top_tb.
+) (
+    output logic pruebas_terminadas = 1'b0
+);
 
     // Reloj y reset
     logic clk;
@@ -71,8 +75,10 @@ module disp_hex_mux_tb;
 
     initial begin
 
-        $dumpfile("disp_hex_mux_tb.vcd");
-        $dumpvars(0, disp_hex_mux_tb);
+        if (FINALIZAR) begin
+    $dumpfile("disp_hex_mux_tb.vcd");
+            $dumpvars(0, disp_hex_mux_tb);
+        end
 
         errores = 0;
         pruebas = 0;
@@ -123,7 +129,9 @@ module disp_hex_mux_tb;
         else
             $display("EXISTEN PRUEBAS FALLIDAS");
 
-        $finish;
+        if (errores != 0) $fatal(1, "Fallo disp_hex_mux_tb");
+        pruebas_terminadas = 1'b1;
+        if (FINALIZAR) $finish;
 
     end
 

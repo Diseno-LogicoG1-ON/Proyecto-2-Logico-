@@ -1,5 +1,9 @@
 `timescale 1ns/1ps
-module tb_sincronizador_reset;
+module tb_sincronizador_reset #(
+    parameter FINALIZAR = 1 // 0 cuando se ejecuta dentro de top_tb.
+) (
+    output logic pruebas_terminadas = 1'b0
+);
     logic clk = 0;
     always #18.5185 clk = ~clk; // Aproximadamente 27 MHz.
 
@@ -15,8 +19,10 @@ module tb_sincronizador_reset;
         if (condicion !== 1'b1) $fatal(1, "%s", mensaje);
     endtask
     initial begin
-        $dumpfile("sincronizador_reset.vcd");
-        $dumpvars(0, tb_sincronizador_reset);
+        if (FINALIZAR) begin
+    $dumpfile("sincronizador_reset.vcd");
+            $dumpvars(0, tb_sincronizador_reset);
+        end
 
         // 1. Inicializacion: este modulo no tiene reset propio.
         repeat (2) ciclo();
@@ -37,10 +43,11 @@ module tb_sincronizador_reset;
         // La simulacion digital no modela ni demuestra ausencia de metastabilidad.
 
         $display("PASS: tb_sincronizador_reset");
-        $finish;
+        pruebas_terminadas = 1'b1;
+        if (FINALIZAR) $finish;
     end
     initial begin
         #100000;
-        $fatal(1, "Tiempo limite excedido");
+        if (!pruebas_terminadas) $fatal(1, "Tiempo limite excedido");
     end
 endmodule

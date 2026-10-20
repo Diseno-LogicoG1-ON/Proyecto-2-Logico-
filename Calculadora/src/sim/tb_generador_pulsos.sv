@@ -1,7 +1,11 @@
 
 `timescale 1ns/1ps
 
-module tb_generador_pulsos;
+module tb_generador_pulsos #(
+    parameter FINALIZAR = 1 // 0 cuando se ejecuta dentro de top_tb.
+) (
+    output logic pruebas_terminadas = 1'b0
+);
 
     // Parametros reducidos para acelerar simulacion
     localparam integer CLK_HZ     = 100;
@@ -140,7 +144,9 @@ module tb_generador_pulsos;
 
         $display("================================");
 
-        $finish;
+        if (errores != 0) $fatal(1, "Fallo tb_generador_pulsos");
+        pruebas_terminadas = 1'b1;
+        if (FINALIZAR) $finish;
     end
 
 endmodule

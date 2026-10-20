@@ -1,6 +1,10 @@
 `timescale 1ns/1ps
 
-module display_top_tb;
+module display_top_tb #(
+    parameter FINALIZAR = 1 // 0 cuando se ejecuta dentro de top_tb.
+) (
+    output logic pruebas_terminadas = 1'b0
+);
 
     logic clk;
     logic reset;
@@ -140,8 +144,10 @@ module display_top_tb;
 
     initial begin
 
-        $dumpfile("display_top_tb.vcd");
-        $dumpvars(0, display_top_tb);
+        if (FINALIZAR) begin
+    $dumpfile("display_top_tb.vcd");
+            $dumpvars(0, display_top_tb);
+        end
 
         pruebas = 0;
         errores = 0;
@@ -186,7 +192,8 @@ module display_top_tb;
         else
             $fatal(1, "FALLARON PRUEBAS");
 
-        $finish;
+        pruebas_terminadas = 1'b1;
+        if (FINALIZAR) $finish;
     end
 
 endmodule

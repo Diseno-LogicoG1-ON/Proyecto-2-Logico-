@@ -1,5 +1,9 @@
 `timescale 1ns/1ps
-module tb_control_fsm;
+module tb_control_fsm #(
+    parameter FINALIZAR = 1 // 0 cuando se ejecuta dentro de top_tb.
+) (
+    output logic pruebas_terminadas = 1'b0
+);
     logic clk = 0;
     always #18.5185 clk = ~clk; // Aproximadamente 27 MHz.
 
@@ -19,8 +23,10 @@ module tb_control_fsm;
         if (condicion !== 1'b1) $fatal(1, "%s", mensaje);
     endtask
     initial begin
-        $dumpfile("control_fsm.vcd");
-        $dumpvars(0, tb_control_fsm);
+        if (FINALIZAR) begin
+    $dumpfile("control_fsm.vcd");
+            $dumpvars(0, tb_control_fsm);
+        end
 
         // 1. Reset y rechazo de confirmacion sin operando.
         ciclo(); comprobar(estado_debug == 0 && limpiar, "Reset");
@@ -53,10 +59,11 @@ module tb_control_fsm;
         ciclo(); comprobar(estado_debug == 0, "C no retorna a A");
 
         $display("PASS: tb_control_fsm");
-        $finish;
+        pruebas_terminadas = 1'b1;
+        if (FINALIZAR) $finish;
     end
     initial begin
         #100000;
-        $fatal(1, "Tiempo limite excedido");
+        if (!pruebas_terminadas) $fatal(1, "Tiempo limite excedido");
     end
 endmodule

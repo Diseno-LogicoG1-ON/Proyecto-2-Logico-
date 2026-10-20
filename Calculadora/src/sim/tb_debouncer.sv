@@ -1,6 +1,10 @@
 `timescale 1ns / 100ps
 
-module tb_DeBounce;
+module tb_DeBounce #(
+    parameter FINALIZAR = 1 // 0 cuando se ejecuta dentro de top_tb.
+) (
+    output logic pruebas_terminadas = 1'b0
+);
 
     logic clk;
     logic n_reset;
@@ -96,6 +100,7 @@ module tb_DeBounce;
             $display("RESULTADO FINAL: HAY PRUEBAS FALLIDAS");
 
         if (errores != 0) $fatal(1, "La verificacion del debounce fallo");
-        $finish;
+        pruebas_terminadas = 1'b1;
+        if (FINALIZAR) $finish;
     end
 endmodule

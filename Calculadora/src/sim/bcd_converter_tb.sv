@@ -1,6 +1,10 @@
 `timescale 1ns/1ps
 
-module bcd_converter_tb;
+module bcd_converter_tb #(
+    parameter FINALIZAR = 1 // 0 cuando se ejecuta dentro de top_tb.
+) (
+    output logic pruebas_terminadas = 1'b0
+);
 
     // Parametros para numeros de 0 a 999
     parameter IN_W  = 10;
@@ -25,8 +29,10 @@ module bcd_converter_tb;
 
     initial begin
 
-        $dumpfile("bcd_converter_tb.vcd");
-        $dumpvars(0, bcd_converter_tb);
+        if (FINALIZAR) begin
+    $dumpfile("bcd_converter_tb.vcd");
+            $dumpvars(0, bcd_converter_tb);
+        end
 
         in = 0;
         errores = 0;
@@ -84,7 +90,9 @@ module bcd_converter_tb;
         else
             $display("EXISTEN PRUEBAS FALLIDAS");
 
-        $finish;
+        if (errores != 0) $fatal(1, "Fallo bcd_converter_tb");
+        pruebas_terminadas = 1'b1;
+        if (FINALIZAR) $finish;
 
     end
 

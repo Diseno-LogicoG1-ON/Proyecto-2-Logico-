@@ -1,5 +1,9 @@
 `timescale 1ns/1ps
-module tb_pulso_tecla;
+module tb_pulso_tecla #(
+    parameter FINALIZAR = 1 // 0 cuando se ejecuta dentro de top_tb.
+) (
+    output logic pruebas_terminadas = 1'b0
+);
     logic clk = 0;
     always #18.5185 clk = ~clk; // Aproximadamente 27 MHz.
 
@@ -17,8 +21,10 @@ module tb_pulso_tecla;
         if (condicion !== 1'b1) $fatal(1, "%s", mensaje);
     endtask
     initial begin
-        $dumpfile("pulso_tecla.vcd");
-        $dumpvars(0, tb_pulso_tecla);
+        if (FINALIZAR) begin
+    $dumpfile("pulso_tecla.vcd");
+            $dumpvars(0, tb_pulso_tecla);
+        end
 
         // 1. Reset y reposo: no hay eventos.
         ciclo();
@@ -47,10 +53,11 @@ module tb_pulso_tecla;
         ciclo(); comprobar(!tecla_valida && tecla == 0, "Prioridad de reset");
 
         $display("PASS: tb_pulso_tecla");
-        $finish;
+        pruebas_terminadas = 1'b1;
+        if (FINALIZAR) $finish;
     end
     initial begin
         #100000;
-        $fatal(1, "Tiempo limite excedido");
+        if (!pruebas_terminadas) $fatal(1, "Tiempo limite excedido");
     end
 endmodule

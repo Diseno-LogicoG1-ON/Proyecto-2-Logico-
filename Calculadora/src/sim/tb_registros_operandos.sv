@@ -1,6 +1,10 @@
 `timescale 1ns/1ps
 
-module tb_registros_operandos;
+module tb_registros_operandos #(
+    parameter FINALIZAR = 1 // 0 cuando se ejecuta dentro de top_tb.
+) (
+    output logic pruebas_terminadas = 1'b0
+);
 
     logic clk = 1'b0;
     logic rst;
@@ -76,8 +80,10 @@ module tb_registros_operandos;
     endtask
 
     initial begin
-        $dumpfile("registros_operandos.vcd");
-        $dumpvars(0, tb_registros_operandos);
+        if (FINALIZAR) begin
+    $dumpfile("registros_operandos.vcd");
+            $dumpvars(0, tb_registros_operandos);
+        end
 
         rst            = 1'b1;
         limpiar        = 1'b0;
@@ -121,13 +127,14 @@ module tb_registros_operandos;
         comprobar("5. Limpiar", 10'd0, 10'd0, 2'd0, 2'd0);
 
         $display("LAS CINCO PRUEBAS PASARON");
-        $finish;
+        pruebas_terminadas = 1'b1;
+        if (FINALIZAR) $finish;
     end
 
     // Detiene la simulacion si ocurre un bloqueo.
     initial begin
         #10000;
-        $fatal(1, "Tiempo limite excedido");
+        if (!pruebas_terminadas) $fatal(1, "Tiempo limite excedido");
     end
 
 endmodule
