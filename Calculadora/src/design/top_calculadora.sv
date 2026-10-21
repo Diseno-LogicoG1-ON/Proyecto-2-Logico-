@@ -141,15 +141,17 @@ module top_calculadora (
     // 8. VISUALIZACION EN 7 SEGMENTOS
     // ==========================================
 
-    display_top u_display (
-        .clk(clk),
-        .reset(reset_sincronizado),
+    
+display_top u_display (
+    .clk(clk),
+    .reset(reset_sincronizado),
 
-        .valor_bin(valor_mostrar),
-        .signo(signo_mostrar),
+    .valor_bin(valor_mostrar), //valor_mostrar
+    .signo(signo_mostrar),
 
-        .dig_sel(dig_sel),
-        .seg(seg)
-    );
+    .dig_sel(dig_sel),
+    .seg(seg)
+);
+
 
 endmodule

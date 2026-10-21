@@ -39,7 +39,7 @@
       },
       "attributes": {
         "top": "00000000000000000000000000000001",
-        "src": "../design/top_calculadora.sv:2.1-155.10"
+        "src": "../design/top_calculadora.sv:2.1-157.10"
       },
       "ports": {
         "seg": {
@@ -1715,7 +1715,7 @@
             "NEXTPNR_BEL": "R15C8_SLICE1",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -1753,7 +1753,7 @@
             "NEXTPNR_BEL": "R14C10_SLICE5",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -1791,7 +1791,7 @@
             "NEXTPNR_BEL": "R14C10_SLICE2",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -1829,7 +1829,7 @@
             "NEXTPNR_BEL": "R15C6_SLICE5",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -2016,7 +2016,7 @@
             "NEXTPNR_BEL": "R14C5_SLICE2",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -2054,7 +2054,7 @@
             "NEXTPNR_BEL": "R14C5_SLICE3",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -2092,7 +2092,7 @@
             "NEXTPNR_BEL": "R15C3_SLICE5",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -2130,7 +2130,7 @@
             "NEXTPNR_BEL": "R13C3_SLICE2",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -2168,7 +2168,7 @@
             "NEXTPNR_BEL": "R15C3_SLICE1",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -2206,7 +2206,7 @@
             "NEXTPNR_BEL": "R13C2_SLICE3",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -2244,7 +2244,7 @@
             "NEXTPNR_BEL": "R15C2_SLICE5",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -2282,7 +2282,7 @@
             "NEXTPNR_BEL": "R13C2_SLICE4",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -2320,7 +2320,7 @@
             "NEXTPNR_BEL": "R13C2_SLICE0",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -2358,7 +2358,7 @@
             "NEXTPNR_BEL": "R13C2_SLICE1",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -2396,7 +2396,7 @@
             "NEXTPNR_BEL": "R13C4_SLICE5",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -2434,7 +2434,7 @@
             "NEXTPNR_BEL": "R13C4_SLICE2",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -2472,7 +2472,7 @@
             "NEXTPNR_BEL": "R13C4_SLICE4",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -2510,7 +2510,7 @@
             "NEXTPNR_BEL": "R14C5_SLICE5",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -2548,7 +2548,7 @@
             "NEXTPNR_BEL": "R13C4_SLICE0",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -2586,7 +2586,7 @@
             "NEXTPNR_BEL": "R15C3_SLICE3",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -2624,7 +2624,7 @@
             "NEXTPNR_BEL": "R13C3_SLICE0",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -2662,7 +2662,7 @@
             "NEXTPNR_BEL": "R13C3_SLICE1",
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "LSR": "input",
@@ -53932,7 +53932,7 @@
           "attributes": {
             "ROUTING": "R12C6_S24;R12C6_S212_S240;1;R13C6_X03;R13C6_S241_X03;1;R13C6_A1;R13C6_X03_A1;1;R6C2_Q5;;1;R6C2_S25;R6C2_Q5_S250;1;R8C6_S20;R8C6_E202_S200;1;R8C2_E25;R8C2_S252_E250;1;R8C4_E20;R8C4_E252_E200;1;R10C6_S21;R10C6_S202_S210;1;R11C6_A7;R11C6_S211_A7;1",
             "force_downto": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:17.18-17.27",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:17.18-17.27",
             "hdlname": "u_display valor_bcd"
           }
         },
@@ -53948,7 +53948,7 @@
           "bits": [ 3878365 ] ,
           "attributes": {
             "ROUTING": "R11C6_B1;R11C6_X07_B1;1;R11C6_Q4;;1;R11C6_X07;R11C6_Q4_X07;1;R11C6_B7;R11C6_X07_B7;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:17.18-17.27",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:17.18-17.27",
             "hdlname": "u_display valor_bcd"
           }
         },
@@ -53967,7 +53967,7 @@
           "bits": [ 3878359 ] ,
           "attributes": {
             "ROUTING": "R11C6_C7;R11C6_S222_C7;1;R9C6_Q2;;1;R9C6_S22;R9C6_Q2_S220;1;R11C6_S23;R11C6_S222_S230;1;R13C6_X08;R13C6_S232_X08;1;R13C6_B4;R13C6_X08_B4;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:17.18-17.27",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:17.18-17.27",
             "hdlname": "u_display valor_bcd"
           }
         },
@@ -54113,7 +54113,7 @@
           "bits": [ 3878258 ] ,
           "attributes": {
             "ROUTING": "R11C6_X02;R11C6_Q3_X02;1;R11C6_D7;R11C6_X02_D7;1;R11C6_Q3;;1;R11C6_SN10;R11C6_Q3_SN10;1;R12C6_B1;R12C6_S111_B1;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:17.18-17.27",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:17.18-17.27",
             "hdlname": "u_display valor_bcd"
           }
         },
@@ -54131,7 +54131,7 @@
           "bits": [ 3878236 ] ,
           "attributes": {
             "ROUTING": "R14C5_F0;;1;R14C5_X05;R14C5_F0_X05;1;R14C5_A2;R14C5_X05_A2;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_next"
           }
         },
@@ -54141,7 +54141,7 @@
           "attributes": {
             "ROUTING": " ",
             "unused_bits": "17",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:38.25-38.27",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:38.25-38.27",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -54150,7 +54150,7 @@
           "bits": [ 3878233 ] ,
           "attributes": {
             "ROUTING": "R14C2_F2;;1;R14C2_SN10;R14C2_F2_SN10;1;R13C2_A0;R13C2_N111_A0;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_next"
           }
         },
@@ -54159,7 +54159,7 @@
           "bits": [ 3878232 ] ,
           "attributes": {
             "ROUTING": "R13C2_Q0;;1;R13C2_S20;R13C2_Q0_S200;1;R14C2_X01;R14C2_S201_X01;1;R14C2_B2;R14C2_X01_B2;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_reg"
           }
         },
@@ -54168,7 +54168,7 @@
           "bits": [ 3878230 ] ,
           "attributes": {
             "ROUTING": "R14C2_F3;;1;R14C2_SN20;R14C2_F3_SN20;1;R13C2_A4;R13C2_N121_A4;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_next"
           }
         },
@@ -54177,7 +54177,7 @@
           "bits": [ 3878229 ] ,
           "attributes": {
             "ROUTING": "R13C2_Q4;;1;R13C2_SN10;R13C2_Q4_SN10;1;R14C2_B3;R14C2_S111_B3;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_reg"
           }
         },
@@ -54187,7 +54187,7 @@
           "attributes": {
             "ROUTING": " ",
             "unused_bits": "17",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -54196,7 +54196,7 @@
           "bits": [ 3878225 ] ,
           "attributes": {
             "ROUTING": "R14C2_F4;;1;R14C2_S10;R14C2_F4_S100;1;R15C2_A5;R15C2_S101_A5;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_next"
           }
         },
@@ -54205,7 +54205,7 @@
           "bits": [ 3878224 ] ,
           "attributes": {
             "ROUTING": "R15C2_Q5;;1;R15C2_N10;R15C2_Q5_N100;1;R14C2_B4;R14C2_N101_B4;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_reg"
           }
         },
@@ -54215,7 +54215,7 @@
           "attributes": {
             "ROUTING": " ",
             "unused_bits": "17",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -54224,7 +54224,7 @@
           "bits": [ 3878220 ] ,
           "attributes": {
             "ROUTING": "R14C2_F5;;1;R14C2_N25;R14C2_F5_N250;1;R13C2_A3;R13C2_N251_A3;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_next"
           }
         },
@@ -54233,7 +54233,7 @@
           "bits": [ 3878219 ] ,
           "attributes": {
             "ROUTING": "R13C2_Q3;;1;R13C2_SN20;R13C2_Q3_SN20;1;R14C2_B5;R14C2_S121_B5;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_reg"
           }
         },
@@ -54243,7 +54243,7 @@
           "attributes": {
             "ROUTING": " ",
             "unused_bits": "17",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -54252,7 +54252,7 @@
           "bits": [ 3878215 ] ,
           "attributes": {
             "ROUTING": "R14C3_F0;;1;R14C3_S13;R14C3_F0_S130;1;R15C3_A1;R15C3_S131_A1;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_next"
           }
         },
@@ -54261,7 +54261,7 @@
           "bits": [ 3878214 ] ,
           "attributes": {
             "ROUTING": "R15C3_Q1;;1;R15C3_N21;R15C3_Q1_N210;1;R14C3_B0;R14C3_N211_B0;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_reg"
           }
         },
@@ -54271,7 +54271,7 @@
           "attributes": {
             "ROUTING": " ",
             "unused_bits": "17",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -54280,7 +54280,7 @@
           "bits": [ 3878210 ] ,
           "attributes": {
             "ROUTING": "R14C3_F1;;1;R14C3_N21;R14C3_F1_N210;1;R13C3_X02;R13C3_N211_X02;1;R13C3_A2;R13C3_X02_A2;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_next"
           }
         },
@@ -54289,7 +54289,7 @@
           "bits": [ 3878209 ] ,
           "attributes": {
             "ROUTING": "R13C3_Q2;;1;R13C3_SN10;R13C3_Q2_SN10;1;R14C3_B1;R14C3_S111_B1;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_reg"
           }
         },
@@ -54299,7 +54299,7 @@
           "attributes": {
             "ROUTING": " ",
             "unused_bits": "17",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -54308,7 +54308,7 @@
           "bits": [ 3878205 ] ,
           "attributes": {
             "ROUTING": "R14C3_F2;;1;R14C3_S10;R14C3_F2_S100;1;R15C3_A5;R15C3_S101_A5;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_next"
           }
         },
@@ -54317,7 +54317,7 @@
           "bits": [ 3878204 ] ,
           "attributes": {
             "ROUTING": "R15C3_Q5;;1;R15C3_N13;R15C3_Q5_N130;1;R14C3_B2;R14C3_N131_B2;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_reg"
           }
         },
@@ -54327,7 +54327,7 @@
           "attributes": {
             "ROUTING": " ",
             "unused_bits": "17",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -54336,7 +54336,7 @@
           "bits": [ 3878200 ] ,
           "attributes": {
             "ROUTING": "R14C2_F1;;1;R14C2_N21;R14C2_F1_N210;1;R13C2_X02;R13C2_N211_X02;1;R13C2_A1;R13C2_X02_A1;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_next"
           }
         },
@@ -54345,7 +54345,7 @@
           "bits": [ 3878199 ] ,
           "attributes": {
             "ROUTING": "R13C2_Q1;;1;R13C2_S21;R13C2_Q1_S210;1;R14C2_B1;R14C2_S211_B1;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_reg"
           }
         },
@@ -54355,7 +54355,7 @@
           "attributes": {
             "ROUTING": " ",
             "unused_bits": "17",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -54364,7 +54364,7 @@
           "bits": [ 3878195 ] ,
           "attributes": {
             "ROUTING": "R14C3_F5;;1;R14C3_S25;R14C3_F5_S250;1;R15C3_A3;R15C3_S251_A3;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_next"
           }
         },
@@ -54373,7 +54373,7 @@
           "bits": [ 3878194 ] ,
           "attributes": {
             "ROUTING": "R15C3_Q3;;1;R15C3_N10;R15C3_Q3_N100;1;R14C3_B5;R14C3_N101_B5;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_reg"
           }
         },
@@ -54382,7 +54382,7 @@
           "bits": [ 3878192 ] ,
           "attributes": {
             "ROUTING": "R14C4_F0;;1;R14C4_SN10;R14C4_F0_SN10;1;R13C4_A0;R13C4_N111_A0;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_next"
           }
         },
@@ -54391,7 +54391,7 @@
           "bits": [ 3878191 ] ,
           "attributes": {
             "ROUTING": "R13C4_Q0;;1;R13C4_S20;R13C4_Q0_S200;1;R14C4_X07;R14C4_S201_X07;1;R14C4_B0;R14C4_X07_B0;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_reg"
           }
         },
@@ -54401,7 +54401,7 @@
           "attributes": {
             "ROUTING": " ",
             "unused_bits": "17",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -54410,7 +54410,7 @@
           "bits": [ 3878187 ] ,
           "attributes": {
             "ROUTING": "R14C4_F1;;1;R14C4_EW10;R14C4_F1_EW10;1;R14C5_A5;R14C5_E111_A5;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_next"
           }
         },
@@ -54419,7 +54419,7 @@
           "bits": [ 3878186 ] ,
           "attributes": {
             "ROUTING": "R14C5_Q5;;1;R14C5_W25;R14C5_Q5_W250;1;R14C4_X04;R14C4_W251_X04;1;R14C4_B1;R14C4_X04_B1;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_reg"
           }
         },
@@ -54429,7 +54429,7 @@
           "attributes": {
             "ROUTING": " ",
             "unused_bits": "17",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -54438,7 +54438,7 @@
           "bits": [ 3878182 ] ,
           "attributes": {
             "ROUTING": "R14C4_F2;;1;R14C4_SN20;R14C4_F2_SN20;1;R13C4_A4;R13C4_N121_A4;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_next"
           }
         },
@@ -54447,7 +54447,7 @@
           "bits": [ 3878181 ] ,
           "attributes": {
             "ROUTING": "R13C4_Q4;;1;R13C4_S24;R13C4_Q4_S240;1;R14C4_X03;R14C4_S241_X03;1;R14C4_B2;R14C4_X03_B2;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_reg"
           }
         },
@@ -54457,7 +54457,7 @@
           "attributes": {
             "ROUTING": " ",
             "unused_bits": "17",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -54466,7 +54466,7 @@
           "bits": [ 3878177 ] ,
           "attributes": {
             "ROUTING": "R14C4_F3;;1;R14C4_N23;R14C4_F3_N230;1;R13C4_X02;R13C4_N231_X02;1;R13C4_A2;R13C4_X02_A2;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_next"
           }
         },
@@ -54475,7 +54475,7 @@
           "bits": [ 3878176 ] ,
           "attributes": {
             "ROUTING": "R13C4_Q2;;1;R13C4_SN10;R13C4_Q2_SN10;1;R14C4_B3;R14C4_S111_B3;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_reg"
           }
         },
@@ -54485,7 +54485,7 @@
           "attributes": {
             "ROUTING": " ",
             "unused_bits": "17",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -54494,7 +54494,7 @@
           "bits": [ 3878172 ] ,
           "attributes": {
             "ROUTING": "R14C4_F4;;1;R14C4_N24;R14C4_F4_N240;1;R13C4_X05;R13C4_N241_X05;1;R13C4_A5;R13C4_X05_A5;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_next"
           }
         },
@@ -54503,7 +54503,7 @@
           "bits": [ 3878171 ] ,
           "attributes": {
             "ROUTING": "R13C4_Q5;;1;R13C4_SN20;R13C4_Q5_SN20;1;R14C4_B4;R14C4_S121_B4;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_reg"
           }
         },
@@ -54513,7 +54513,7 @@
           "attributes": {
             "ROUTING": " ",
             "unused_bits": "17",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -54522,7 +54522,7 @@
           "bits": [ 3878167 ] ,
           "attributes": {
             "ROUTING": "R14C4_F5;;1;R14C4_E25;R14C4_F5_E250;1;R14C5_A3;R14C5_E251_A3;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_next"
           }
         },
@@ -54532,7 +54532,7 @@
           "attributes": {
             "ROUTING": " ",
             "unused_bits": "17",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -54542,7 +54542,7 @@
           "attributes": {
             "ROUTING": " ",
             "unused_bits": "17",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -54551,7 +54551,7 @@
           "bits": [ 3878161 ] ,
           "attributes": {
             "ROUTING": "R14C3_F3;;1;R14C3_SN10;R14C3_F3_SN10;1;R13C3_A1;R13C3_N111_A1;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_next"
           }
         },
@@ -54560,7 +54560,7 @@
           "bits": [ 3878160 ] ,
           "attributes": {
             "ROUTING": "R13C3_Q1;;1;R13C3_S21;R13C3_Q1_S210;1;R14C3_B3;R14C3_S211_B3;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_reg"
           }
         },
@@ -54570,7 +54570,7 @@
           "attributes": {
             "ROUTING": " ",
             "unused_bits": "17",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -54579,7 +54579,7 @@
           "bits": [ 3878156 ] ,
           "attributes": {
             "ROUTING": "R14C3_F4;;1;R14C3_N24;R14C3_F4_N240;1;R13C3_X03;R13C3_N241_X03;1;R13C3_A0;R13C3_X03_A0;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_next"
           }
         },
@@ -54588,7 +54588,7 @@
           "bits": [ 3878155 ] ,
           "attributes": {
             "ROUTING": "R13C3_Q0;;1;R13C3_SN20;R13C3_Q0_SN20;1;R14C3_B4;R14C3_S121_B4;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_reg"
           }
         },
@@ -54598,7 +54598,7 @@
           "attributes": {
             "ROUTING": " ",
             "unused_bits": "17",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -54608,7 +54608,7 @@
           "attributes": {
             "ROUTING": " ",
             "unused_bits": "17",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -54759,7 +54759,7 @@
           "attributes": {
             "ROUTING": "R13C6_X02;R13C6_W231_X02;1;R13C6_C1;R13C6_X02_C1;1;R11C7_Q3;;1;R11C7_S23;R11C7_Q3_S230;1;R13C7_W23;R13C7_S232_W230;1;R13C6_B0;R13C6_W231_B0;1",
             "hdlname": "u_display valor_bcd",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:17.18-17.27",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:17.18-17.27",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -54775,7 +54775,7 @@
           "bits": [ 3878093 ] ,
           "attributes": {
             "ROUTING": "R4C7_Q5;;1;R4C7_S83;R4C7_Q5_S830;1;R12C7_W25;R12C7_S838_W250;1;R12C6_N25;R12C6_W251_N250;1;R11C6_A0;R11C6_N251_A0;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:17.18-17.27",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:17.18-17.27",
             "hdlname": "u_display valor_bcd"
           }
         },
@@ -54810,7 +54810,7 @@
           "bits": [ 3878076 ] ,
           "attributes": {
             "ROUTING": "R2C6_Q3;;1;R2C6_S23;R2C6_Q3_S230;1;R4C6_S26;R4C6_S232_S260;1;R6C6_S83;R6C6_S262_S830;1;R14C6_N25;R14C6_S838_N250;1;R12C6_A0;R12C6_N252_A0;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:17.18-17.27",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:17.18-17.27",
             "hdlname": "u_display valor_bcd"
           }
         },
@@ -55048,7 +55048,7 @@
           "bits": [ 3877976 ] ,
           "attributes": {
             "ROUTING": "R14C4_B5;R14C4_W111_B5;1;R14C6_B7;R14C6_E131_B7;1;R14C5_EW10;R14C5_Q3_EW10;1;R14C6_A4;R14C6_E111_A4;1;R14C6_B1;R14C6_E131_B1;1;R14C5_E13;R14C5_Q3_E130;1;R14C6_B0;R14C6_E131_B0;1;R12C5_E25;R12C5_N251_E250;1;R12C6_A1;R12C6_E251_A1;1;R14C5_Q3;;1;R14C5_SN10;R14C5_Q3_SN10;1;R13C5_N25;R13C5_N111_N250;1;R11C5_E25;R11C5_N252_E250;1;R11C6_A1;R11C6_E251_A1;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_reg"
           }
         },
@@ -55057,7 +55057,7 @@
           "bits": [ 3877975 ] ,
           "attributes": {
             "ROUTING": "R14C6_N26;R14C6_E121_N260;1;R12C6_N27;R12C6_N262_N270;1;R11C6_X06;R11C6_N271_X06;1;R11C6_SEL0;R11C6_X06_SEL0;1;R14C5_EW20;R14C5_Q2_EW20;1;R14C6_N22;R14C6_E121_N220;1;R12C6_X05;R12C6_N222_X05;1;R12C6_SEL0;R12C6_X05_SEL0;1;R14C5_S10;R14C5_Q2_S100;1;R14C5_B0;R14C5_S100_B0;1;R14C6_A7;R14C6_X01_A7;1;R14C6_A1;R14C6_X01_A1;1;R14C6_B4;R14C6_X01_B4;1;R14C6_A0;R14C6_X01_A0;1;R14C5_Q2;;1;R14C5_E22;R14C5_Q2_E220;1;R14C6_X01;R14C6_E221_X01;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6",
             "hdlname": "u_display u_mux q_reg"
           }
         },
@@ -56602,7 +56602,7 @@
           "bits": [ 3877515 ] ,
           "attributes": {
             "ROUTING": "R16C7_Q2;;1;R16C7_S22;R16C7_Q2_S220;1;R18C7_S23;R18C7_S222_S230;1;R20C7_S23;R20C7_S232_S230;1;R22C7_S26;R22C7_S232_S260;1;R24C7_S27;R24C7_S262_S270;1;R26C7_S27;R26C7_S272_S270;1;R28C7_E27;R28C7_S272_E270;1;R28C9_E27;R28C9_E272_E270;1;R28C11_E22;R28C11_E272_E220;1;R28C13_E23;R28C13_E222_E230;1;R28C15_E26;R28C15_E232_E260;1;R28C17_E27;R28C17_E262_E270;1;R28C19_E82;R28C19_E272_E820;1;R28C23_S27;R28C23_E824_S270;1;R29C23_A0;R29C23_S271_A0;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:10.24-10.27",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:10.24-10.27",
             "hdlname": "u_display seg"
           }
         },
@@ -56620,7 +56620,7 @@
           "bits": [ 3877512 ] ,
           "attributes": {
             "ROUTING": "R16C7_Q3;;1;R16C7_E23;R16C7_Q3_E230;1;R16C9_E23;R16C9_E232_E230;1;R16C11_E26;R16C11_E232_E260;1;R16C13_S26;R16C13_E262_S260;1;R18C13_S26;R18C13_S262_S260;1;R20C13_S27;R20C13_S262_S270;1;R22C13_S22;R22C13_S272_S220;1;R24C13_S22;R24C13_S222_S220;1;R26C13_S22;R26C13_S222_S220;1;R28C13_S22;R28C13_S222_S220;1;R29C13_D1;R29C13_S221_D1;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:10.24-10.27",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:10.24-10.27",
             "hdlname": "u_display seg"
           }
         },
@@ -56638,7 +56638,7 @@
           "bits": [ 3877509 ] ,
           "attributes": {
             "ROUTING": "R16C7_Q5;;1;R16C7_E25;R16C7_Q5_E250;1;R16C9_E25;R16C9_E252_E250;1;R16C11_S25;R16C11_E252_S250;1;R18C11_S25;R18C11_S252_S250;1;R20C11_E25;R20C11_S252_E250;1;R20C13_S25;R20C13_E252_S250;1;R22C13_S20;R22C13_S252_S200;1;R24C13_S21;R24C13_S202_S210;1;R26C13_S24;R26C13_S212_S240;1;R28C13_S25;R28C13_S242_S250;1;R29C13_A0;R29C13_S251_A0;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:10.24-10.27",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:10.24-10.27",
             "hdlname": "u_display seg"
           }
         },
@@ -56656,7 +56656,7 @@
           "bits": [ 3877506 ] ,
           "attributes": {
             "ROUTING": "R16C7_Q4;;1;R16C7_E24;R16C7_Q4_E240;1;R16C9_S24;R16C9_E242_S240;1;R18C9_E24;R18C9_S242_E240;1;R18C11_S24;R18C11_E242_S240;1;R20C11_S24;R20C11_S242_S240;1;R22C11_S24;R22C11_S242_S240;1;R24C11_S24;R24C11_S242_S240;1;R26C11_S25;R26C11_S242_S250;1;R28C11_S20;R28C11_S252_S200;1;R29C11_D1;R29C11_S201_D1;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:10.24-10.27",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:10.24-10.27",
             "hdlname": "u_display seg"
           }
         },
@@ -56674,7 +56674,7 @@
           "bits": [ 3877503 ] ,
           "attributes": {
             "ROUTING": "R15C7_Q3;;1;R15C7_E23;R15C7_Q3_E230;1;R15C9_E26;R15C9_E232_E260;1;R15C11_S26;R15C11_E262_S260;1;R17C11_S27;R17C11_S262_S270;1;R19C11_S22;R19C11_S272_S220;1;R21C11_S23;R21C11_S222_S230;1;R23C11_S26;R23C11_S232_S260;1;R25C11_S26;R25C11_S262_S260;1;R27C11_S27;R27C11_S262_S270;1;R29C11_A0;R29C11_S272_A0;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:10.24-10.27",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:10.24-10.27",
             "hdlname": "u_display seg"
           }
         },
@@ -56693,7 +56693,7 @@
           "bits": [ 3877500 ] ,
           "attributes": {
             "ROUTING": "R16C7_Q1;;1;R16C7_S21;R16C7_Q1_S210;1;R18C7_S21;R18C7_S212_S210;1;R20C7_S24;R20C7_S212_S240;1;R22C7_S24;R22C7_S242_S240;1;R24C7_S25;R24C7_S242_S250;1;R26C7_S20;R26C7_S252_S200;1;R28C7_E20;R28C7_S202_E200;1;R28C8_S20;R28C8_E201_S200;1;R29C8_D1;R29C8_S201_D1;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:10.24-10.27",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:10.24-10.27",
             "hdlname": "u_display seg"
           }
         },
@@ -56711,7 +56711,7 @@
           "bits": [ 3877497 ] ,
           "attributes": {
             "ROUTING": "R16C7_Q0;;1;R16C7_S20;R16C7_Q0_S200;1;R18C7_S20;R18C7_S202_S200;1;R20C7_S21;R20C7_S202_S210;1;R22C7_S21;R22C7_S212_S210;1;R24C7_S24;R24C7_S212_S240;1;R26C7_S82;R26C7_S242_S820;1;R29C7_E27;R29C7_N824_E270;1;R29C8_A0;R29C8_E271_A0;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:10.24-10.27",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:10.24-10.27",
             "hdlname": "u_display seg"
           }
         },
@@ -56817,7 +56817,7 @@
           "bits": [ 3877480 ] ,
           "attributes": {
             "ROUTING": "R15C6_Q5;;1;R15C6_S25;R15C6_Q5_S250;1;R17C6_E25;R17C6_S252_E250;1;R17C8_S25;R17C8_E252_S250;1;R19C8_E25;R19C8_S252_E250;1;R19C10_E25;R19C10_E252_E250;1;R19C12_S25;R19C12_E252_S250;1;R21C12_E25;R21C12_S252_E250;1;R21C14_E20;R21C14_E252_E200;1;R21C16_E20;R21C16_E202_E200;1;R21C18_E21;R21C18_E202_E210;1;R21C20_E24;R21C20_E212_E240;1;R21C22_S24;R21C22_E242_S240;1;R23C22_S24;R23C22_S242_S240;1;R25C22_S25;R25C22_S242_S250;1;R27C22_S20;R27C22_S252_S200;1;R29C22_E20;R29C22_S202_E200;1;R29C23_D1;R29C23_E201_D1;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:9.24-9.31",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:9.24-9.31",
             "hdlname": "u_display dig_sel"
           }
         },
@@ -56835,7 +56835,7 @@
           "bits": [ 3877477 ] ,
           "attributes": {
             "ROUTING": "R14C10_Q2;;1;R14C10_S22;R14C10_Q2_S220;1;R16C10_S22;R16C10_S222_S220;1;R18C10_S23;R18C10_S222_S230;1;R20C10_E23;R20C10_S232_E230;1;R20C12_E26;R20C12_E232_E260;1;R20C14_E27;R20C14_E262_E270;1;R20C16_E22;R20C16_E272_E220;1;R20C18_E22;R20C18_E222_E220;1;R20C20_S22;R20C20_E222_S220;1;R22C20_S22;R22C20_S222_S220;1;R24C20_S23;R24C20_S222_S230;1;R26C20_E23;R26C20_S232_E230;1;R26C22_E23;R26C22_E232_E230;1;R26C24_E26;R26C24_E232_E260;1;R26C26_S26;R26C26_E262_S260;1;R28C26_E26;R28C26_S262_E260;1;R28C28_E27;R28C28_E262_E270;1;R28C30_E22;R28C30_E272_E220;1;R28C32_E22;R28C32_E222_E220;1;R28C33_S22;R28C33_E221_S220;1;R29C33_D1;R29C33_S221_D1;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:9.24-9.31",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:9.24-9.31",
             "hdlname": "u_display dig_sel"
           }
         },
@@ -56852,7 +56852,7 @@
           "bits": [ 3877474 ] ,
           "attributes": {
             "ROUTING": "R14C10_Q5;;1;R14C10_S25;R14C10_Q5_S250;1;R16C10_S25;R16C10_S252_S250;1;R18C10_E25;R18C10_S252_E250;1;R18C12_E25;R18C12_E252_E250;1;R18C14_E20;R18C14_E252_E200;1;R18C16_E21;R18C16_E202_E210;1;R18C18_E21;R18C18_E212_E210;1;R18C20_E21;R18C20_E212_E210;1;R18C22_S21;R18C22_E212_S210;1;R20C22_S24;R20C22_S212_S240;1;R22C22_S25;R22C22_S242_S250;1;R24C22_S20;R24C22_S252_S200;1;R26C22_S20;R26C22_S202_S200;1;R28C22_E20;R28C22_S202_E200;1;R28C24_E21;R28C24_E202_E210;1;R28C26_E24;R28C26_E212_E240;1;R28C28_E25;R28C28_E242_E250;1;R28C29_S25;R28C29_E251_S250;1;R29C29_A0;R29C29_S251_A0;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:9.24-9.31",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:9.24-9.31",
             "hdlname": "u_display dig_sel"
           }
         },
@@ -56871,7 +56871,7 @@
           "bits": [ 3877470 ] ,
           "attributes": {
             "ROUTING": "R15C8_Q1;;1;R15C8_E21;R15C8_Q1_E210;1;R15C10_E24;R15C10_E212_E240;1;R15C12_E25;R15C12_E242_E250;1;R15C14_E20;R15C14_E252_E200;1;R15C16_E21;R15C16_E202_E210;1;R15C18_E24;R15C18_E212_E240;1;R15C20_E24;R15C20_E242_E240;1;R15C22_E25;R15C22_E242_E250;1;R15C24_E25;R15C24_E252_E250;1;R15C26_E20;R15C26_E252_E200;1;R15C28_E20;R15C28_E202_E200;1;R15C30_S20;R15C30_E202_S200;1;R17C30_S21;R17C30_S202_S210;1;R19C30_S24;R19C30_S212_S240;1;R21C30_E24;R21C30_S242_E240;1;R21C32_S24;R21C32_E242_S240;1;R23C32_S24;R23C32_S242_S240;1;R25C32_S24;R25C32_S242_S240;1;R27C32_S24;R27C32_S242_S240;1;R29C32_E24;R29C32_S242_E240;1;R29C34_E24;R29C34_E242_E240;1;R29C36_E25;R29C36_E242_E250;1;R29C38_E25;R29C38_E252_E250;1;R29C40_E25;R29C40_E252_E250;1;R29C41_A0;R29C41_E251_A0;1",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:9.24-9.31",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:9.24-9.31",
             "hdlname": "u_display dig_sel"
           }
         }

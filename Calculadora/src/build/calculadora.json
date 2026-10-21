@@ -8747,7 +8747,7 @@
     "top_calculadora": {
       "attributes": {
         "top": "00000000000000000000000000000001",
-        "src": "../design/top_calculadora.sv:2.1-155.10"
+        "src": "../design/top_calculadora.sv:2.1-157.10"
       },
       "ports": {
         "clk": {
@@ -12495,7 +12495,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -12518,7 +12518,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -12541,7 +12541,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -12564,7 +12564,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -12739,7 +12739,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -12762,7 +12762,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -12810,7 +12810,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -12858,7 +12858,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -12906,7 +12906,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -12954,7 +12954,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -13002,7 +13002,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:111.5-119.8|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -13378,7 +13378,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
           },
           "port_directions": {
             "CIN": "input",
@@ -13405,7 +13405,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
           },
           "port_directions": {
             "CIN": "input",
@@ -13432,7 +13432,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
           },
           "port_directions": {
             "CIN": "input",
@@ -13459,7 +13459,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
           },
           "port_directions": {
             "CIN": "input",
@@ -13486,7 +13486,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
           },
           "port_directions": {
             "CIN": "input",
@@ -13513,7 +13513,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
           },
           "port_directions": {
             "CIN": "input",
@@ -13540,7 +13540,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
           },
           "port_directions": {
             "CIN": "input",
@@ -13567,7 +13567,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
           },
           "port_directions": {
             "CIN": "input",
@@ -13594,7 +13594,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
           },
           "port_directions": {
             "CIN": "input",
@@ -13621,7 +13621,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
           },
           "port_directions": {
             "CIN": "input",
@@ -13648,7 +13648,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
           },
           "port_directions": {
             "CIN": "input",
@@ -13675,7 +13675,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
           },
           "port_directions": {
             "CIN": "input",
@@ -13702,7 +13702,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
           },
           "port_directions": {
             "CIN": "input",
@@ -13729,7 +13729,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
           },
           "port_directions": {
             "CIN": "input",
@@ -13756,7 +13756,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
           },
           "port_directions": {
             "CIN": "input",
@@ -13783,7 +13783,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
           },
           "port_directions": {
             "CIN": "input",
@@ -13810,7 +13810,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
           },
           "port_directions": {
             "CIN": "input",
@@ -13837,7 +13837,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:57.7-63.5"
           },
           "port_directions": {
             "CIN": "input",
@@ -13864,7 +13864,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -13887,7 +13887,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -13910,7 +13910,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -13933,7 +13933,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -13956,7 +13956,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -13979,7 +13979,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -14002,7 +14002,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -14025,7 +14025,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -14048,7 +14048,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -14071,7 +14071,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -14094,7 +14094,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -14117,7 +14117,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -14140,7 +14140,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -14163,7 +14163,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -14186,7 +14186,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -14209,7 +14209,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -14232,7 +14232,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -14255,7 +14255,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:30.5-34.29|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -40493,7 +40493,7 @@
           "bits": [ 329, 327, 325, 309 ],
           "attributes": {
             "hdlname": "u_display centenas",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:19.17-19.25"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:19.17-19.25"
           }
         },
         "u_display.clk": {
@@ -40501,7 +40501,7 @@
           "bits": [ 40 ],
           "attributes": {
             "hdlname": "u_display clk",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:4.24-4.27"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:4.24-4.27"
           }
         },
         "u_display.decenas": {
@@ -40509,7 +40509,7 @@
           "bits": [ 254, 250, 332, 249 ],
           "attributes": {
             "hdlname": "u_display decenas",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:20.17-20.24"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:20.17-20.24"
           }
         },
         "u_display.dig_sel": {
@@ -40517,7 +40517,7 @@
           "bits": [ 26, 25, 24, 23 ],
           "attributes": {
             "hdlname": "u_display dig_sel",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:9.24-9.31"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:9.24-9.31"
           }
         },
         "u_display.dig_sel_DFFR_Q_3_D": {
@@ -40549,7 +40549,7 @@
           "bits": [ 239, 237, 235, 233 ],
           "attributes": {
             "hdlname": "u_display hex0",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:26.17-26.21"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:26.17-26.21"
           }
         },
         "u_display.hex3": {
@@ -40557,7 +40557,7 @@
           "bits": [ 53, 99, 53, 99 ],
           "attributes": {
             "hdlname": "u_display hex3",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:23.17-23.21"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:23.17-23.21"
           }
         },
         "u_display.reset": {
@@ -40565,7 +40565,7 @@
           "bits": [ 43 ],
           "attributes": {
             "hdlname": "u_display reset",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:5.24-5.29"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:5.24-5.29"
           }
         },
         "u_display.seg": {
@@ -40573,56 +40573,56 @@
           "bits": [ 38, 37, 36, 35, 34, 33, 32 ],
           "attributes": {
             "hdlname": "u_display seg",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:10.24-10.27"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:10.24-10.27"
           }
         },
         "u_display.seg_DFFR_Q_1_D": {
           "hide_name": 0,
           "bits": [ 222 ],
           "attributes": {
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:117.24-117.43"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:117.24-117.43"
           }
         },
         "u_display.seg_DFFR_Q_2_D": {
           "hide_name": 0,
           "bits": [ 227 ],
           "attributes": {
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:117.24-117.43"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:117.24-117.43"
           }
         },
         "u_display.seg_DFFR_Q_3_D": {
           "hide_name": 0,
           "bits": [ 228 ],
           "attributes": {
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:117.24-117.43"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:117.24-117.43"
           }
         },
         "u_display.seg_DFFR_Q_4_D": {
           "hide_name": 0,
           "bits": [ 229 ],
           "attributes": {
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:117.24-117.43"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:117.24-117.43"
           }
         },
         "u_display.seg_DFFR_Q_5_D": {
           "hide_name": 0,
           "bits": [ 230 ],
           "attributes": {
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:117.24-117.43"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:117.24-117.43"
           }
         },
         "u_display.seg_DFFR_Q_6_D": {
           "hide_name": 0,
           "bits": [ 231 ],
           "attributes": {
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:117.24-117.43"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:117.24-117.43"
           }
         },
         "u_display.seg_DFFR_Q_D": {
           "hide_name": 0,
           "bits": [ 221 ],
           "attributes": {
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:117.24-117.43"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:117.24-117.43"
           }
         },
         "u_display.signo": {
@@ -40630,7 +40630,7 @@
           "bits": [ 1408 ],
           "attributes": {
             "hdlname": "u_display signo",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:7.24-7.29"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:7.24-7.29"
           }
         },
         "u_display.sseg_original": {
@@ -40638,7 +40638,7 @@
           "bits": [ 53, 53, 53, 53, 53, 53, 53, 53 ],
           "attributes": {
             "hdlname": "u_display sseg_original",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:29.17-29.30"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:29.17-29.30"
           }
         },
         "u_display.u_bcd.input_bin": {
@@ -40646,7 +40646,7 @@
           "bits": [ 209, 210, 213, 214, 215, 216, 217, 218, 219, 220 ],
           "attributes": {
             "hdlname": "u_display u_bcd input_bin",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/bcd_converter.sv:5.24-5.33|../design/display_top.sv:39.7-42.6"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/bcd_converter.sv:5.24-5.33|../design/display_top.sv:39.7-42.6"
           }
         },
         "u_display.u_bcd.output_bcd": {
@@ -40654,7 +40654,7 @@
           "bits": [ 239, 237, 235, 233, 254, 250, 332, 249, 329, 327, 325, 309 ],
           "attributes": {
             "hdlname": "u_display u_bcd output_bcd",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/bcd_converter.sv:6.24-6.34|../design/display_top.sv:39.7-42.6"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/bcd_converter.sv:6.24-6.34|../design/display_top.sv:39.7-42.6"
           }
         },
         "u_display.u_bcd.output_bcd_LUT1_I0_1_F": {
@@ -40714,7 +40714,7 @@
           "bits": [ 209, 210, 213, 214, 215, 216, 217, 218, 219, 220 ],
           "attributes": {
             "hdlname": "u_display u_bcd ucode a",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/bcd_converter.sv:10.13-10.50|../design/rom_reg.sv:11.18-11.19|../design/display_top.sv:39.7-42.6"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/bcd_converter.sv:10.13-10.50|../design/rom_reg.sv:11.18-11.19|../design/display_top.sv:39.7-42.6"
           }
         },
         "u_display.u_bcd.ucode.d": {
@@ -40722,7 +40722,7 @@
           "bits": [ 239, 237, 235, 233, 254, 250, 332, 249, 329, 327, 325, 309 ],
           "attributes": {
             "hdlname": "u_display u_bcd ucode d",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/bcd_converter.sv:10.13-10.50|../design/rom_reg.sv:12.19-12.20|../design/display_top.sv:39.7-42.6"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/bcd_converter.sv:10.13-10.50|../design/rom_reg.sv:12.19-12.20|../design/display_top.sv:39.7-42.6"
           }
         },
         "u_display.u_mux.clk": {
@@ -40730,7 +40730,7 @@
           "bits": [ 40 ],
           "attributes": {
             "hdlname": "u_display u_mux clk",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:11.17-11.20|../design/display_top.sv:87.7-101.6"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:11.17-11.20|../design/display_top.sv:87.7-101.6"
           }
         },
         "u_display.u_mux.dp": {
@@ -40738,7 +40738,7 @@
           "bits": [ 53 ],
           "attributes": {
             "hdlname": "u_display u_mux dp",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:23.11-23.13|../design/display_top.sv:87.7-101.6"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:23.11-23.13|../design/display_top.sv:87.7-101.6"
           }
         },
         "u_display.u_mux.dp_in": {
@@ -40746,7 +40746,7 @@
           "bits": [ 99, 99, 99, 99 ],
           "attributes": {
             "hdlname": "u_display u_mux dp_in",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:13.23-13.28|../design/display_top.sv:87.7-101.6"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:13.23-13.28|../design/display_top.sv:87.7-101.6"
           }
         },
         "u_display.u_mux.hex0": {
@@ -40754,7 +40754,7 @@
           "bits": [ 239, 237, 235, 233 ],
           "attributes": {
             "hdlname": "u_display u_mux hex0",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:12.41-12.45|../design/display_top.sv:87.7-101.6"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:12.41-12.45|../design/display_top.sv:87.7-101.6"
           }
         },
         "u_display.u_mux.hex3": {
@@ -40762,7 +40762,7 @@
           "bits": [ 53, 99, 53, 99 ],
           "attributes": {
             "hdlname": "u_display u_mux hex3",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:12.23-12.27|../design/display_top.sv:87.7-101.6"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:12.23-12.27|../design/display_top.sv:87.7-101.6"
           }
         },
         "u_display.u_mux.q_next": {
@@ -40770,7 +40770,7 @@
           "bits": [ 285, 305, 303, 300, 297, 294, 291, 288, 262, 259, 282, 280, 277, 274, 271, 268, 265, 307 ],
           "attributes": {
             "hdlname": "u_display u_mux q_next",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:20.19-20.25|../design/display_top.sv:87.7-101.6"
           }
         },
         "u_display.u_mux.q_next_ALU_SUM_9_COUT": {
@@ -40778,7 +40778,7 @@
           "bits": [ 283, 301, 298, 295, 292, 289, 286, 260, 256, 257, 278, 275, 272, 269, 266, 263, 264, 306 ],
           "attributes": {
             "force_downto": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:38.25-38.27",
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:38.25-38.27",
             "unused_bits": "17"
           }
         },
@@ -40787,7 +40787,7 @@
           "bits": [ 53, 283, 301, 298, 295, 292, 289, 286, 260, 256, 257, 278, 275, 272, 269, 266, 263, 264 ],
           "attributes": {
             "force_downto": "00000000000000000000000000000001",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:36.21-36.33|../design/display_top.sv:87.7-101.6|c:\\Users\\luisg\\OneDrive\\ESCRIT~1\\OSS-CA~1\\bin\\../share/yosys/gowin/arith_map.v:52.24-52.25"
           }
         },
         "u_display.u_mux.q_reg": {
@@ -40795,7 +40795,7 @@
           "bits": [ 284, 304, 302, 299, 296, 293, 290, 287, 261, 258, 281, 279, 276, 273, 270, 267, 207, 206 ],
           "attributes": {
             "hdlname": "u_display u_mux q_reg",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:19.19-19.24|../design/display_top.sv:87.7-101.6"
           }
         },
         "u_display.u_mux.reset": {
@@ -40803,7 +40803,7 @@
           "bits": [ 43 ],
           "attributes": {
             "hdlname": "u_display u_mux reset",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:11.22-11.27|../design/display_top.sv:87.7-101.6"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:11.22-11.27|../design/display_top.sv:87.7-101.6"
           }
         },
         "u_display.u_mux.sseg": {
@@ -40811,7 +40811,7 @@
           "bits": [ 53, 53, 53, 53, 53, 53, 53, 53 ],
           "attributes": {
             "hdlname": "u_display u_mux sseg",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/disp_hex_mux.sv:15.24-15.28|../design/display_top.sv:87.7-101.6"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/disp_hex_mux.sv:15.24-15.28|../design/display_top.sv:87.7-101.6"
           }
         },
         "u_display.unidades": {
@@ -40819,7 +40819,7 @@
           "bits": [ 239, 237, 235, 233 ],
           "attributes": {
             "hdlname": "u_display unidades",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:21.17-21.25"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:21.17-21.25"
           }
         },
         "u_display.valor_bcd": {
@@ -40827,7 +40827,7 @@
           "bits": [ 239, 237, 235, 233, 254, 250, 332, 249, 329, 327, 325, 309 ],
           "attributes": {
             "hdlname": "u_display valor_bcd",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:17.18-17.27"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:17.18-17.27"
           }
         },
         "u_display.valor_bcd_DFFR_Q_D": {
@@ -45124,7 +45124,7 @@
           "bits": [ 209, 210, 213, 214, 215, 216, 217, 218, 219, 220 ],
           "attributes": {
             "hdlname": "u_display valor_bin",
-            "src": "../design/top_calculadora.sv:144.17-153.6|../design/display_top.sv:6.24-6.33"
+            "src": "../design/top_calculadora.sv:145.13-154.2|../design/display_top.sv:6.24-6.33"
           }
         },
         "u_evento_tecla.clk": {

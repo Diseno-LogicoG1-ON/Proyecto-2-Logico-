@@ -15,10 +15,10 @@ Info: Packing ALUs..
 Info: Packing LUT-FFs..
 Info: Packing non-LUT FFs..
 Info: Packing PLLs..
-Info: Checksum: 0x847b9d2e
+Info: Checksum: 0xef3aae42
 
 Info: Annotating ports with timing budgets for target frequency 27.00 MHz
-Info: Checksum: 0x847b9d2e
+Info: Checksum: 0xef3aae42
 
 Info: Device utilisation:
 Info: 	                 VCC:     1/    1   100%
@@ -47,212 +47,212 @@ Info:     at iteration #1, type MUX2_LUT7: wirelen solved = 5390, spread = 5486,
 Info:     at iteration #1, type MUX2_LUT6: wirelen solved = 5442, spread = 5531, legal = 5542; time = 0.01s
 Info:     at iteration #1, type MUX2_LUT8: wirelen solved = 5507, spread = 5507, legal = 5525; time = 0.01s
 Info:     at iteration #1, type MUX2_LUT5: wirelen solved = 5156, spread = 5417, legal = 5430; time = 0.01s
-Info:     at iteration #1, type VCC: wirelen solved = 5430, spread = 5430, legal = 5430; time = 0.00s
-Info:     at iteration #1, type GND: wirelen solved = 5430, spread = 5430, legal = 5430; time = 0.01s
+Info:     at iteration #1, type VCC: wirelen solved = 5430, spread = 5430, legal = 5430; time = 0.01s
+Info:     at iteration #1, type GND: wirelen solved = 5430, spread = 5430, legal = 5430; time = 0.00s
 Info:     at iteration #1, type GSR: wirelen solved = 5430, spread = 5430, legal = 5430; time = 0.01s
 Info:     at iteration #1, type ALL: wirelen solved = 702, spread = 6374, legal = 6388; time = 0.01s
 Info:     at iteration #2, type SLICE: wirelen solved = 1982, spread = 4216, legal = 4520; time = 0.01s
-Info:     at iteration #2, type MUX2_LUT7: wirelen solved = 4407, spread = 4409, legal = 4444; time = 0.01s
+Info:     at iteration #2, type MUX2_LUT7: wirelen solved = 4407, spread = 4409, legal = 4444; time = 0.00s
 Info:     at iteration #2, type MUX2_LUT6: wirelen solved = 4329, spread = 4331, legal = 4338; time = 0.01s
 Info:     at iteration #2, type MUX2_LUT8: wirelen solved = 4284, spread = 4286, legal = 4331; time = 0.01s
 Info:     at iteration #2, type MUX2_LUT5: wirelen solved = 4085, spread = 4173, legal = 4200; time = 0.01s
-Info:     at iteration #2, type VCC: wirelen solved = 4200, spread = 4200, legal = 4200; time = 0.00s
+Info:     at iteration #2, type VCC: wirelen solved = 4200, spread = 4200, legal = 4200; time = 0.01s
 Info:     at iteration #2, type GND: wirelen solved = 4200, spread = 4200, legal = 4200; time = 0.01s
 Info:     at iteration #2, type GSR: wirelen solved = 4200, spread = 4200, legal = 4200; time = 0.00s
-Info:     at iteration #2, type ALL: wirelen solved = 713, spread = 5157, legal = 5196; time = 0.01s
+Info:     at iteration #2, type ALL: wirelen solved = 713, spread = 5157, legal = 5196; time = 0.02s
 Info:     at iteration #3, type SLICE: wirelen solved = 1945, spread = 4672, legal = 4763; time = 0.01s
 Info:     at iteration #3, type MUX2_LUT7: wirelen solved = 4654, spread = 4685, legal = 4740; time = 0.01s
 Info:     at iteration #3, type MUX2_LUT6: wirelen solved = 4605, spread = 4641, legal = 4655; time = 0.01s
-Info:     at iteration #3, type MUX2_LUT8: wirelen solved = 4602, spread = 4602, legal = 4626; time = 0.01s
+Info:     at iteration #3, type MUX2_LUT8: wirelen solved = 4602, spread = 4602, legal = 4626; time = 0.00s
 Info:     at iteration #3, type MUX2_LUT5: wirelen solved = 4249, spread = 4276, legal = 4293; time = 0.01s
-Info:     at iteration #3, type VCC: wirelen solved = 4293, spread = 4293, legal = 4293; time = 0.01s
+Info:     at iteration #3, type VCC: wirelen solved = 4293, spread = 4293, legal = 4293; time = 0.00s
 Info:     at iteration #3, type GND: wirelen solved = 4293, spread = 4293, legal = 4293; time = 0.01s
-Info:     at iteration #3, type GSR: wirelen solved = 4293, spread = 4293, legal = 4293; time = 0.01s
-Info:     at iteration #3, type ALL: wirelen solved = 872, spread = 4296, legal = 4359; time = 0.01s
+Info:     at iteration #3, type GSR: wirelen solved = 4293, spread = 4293, legal = 4293; time = 0.00s
+Info:     at iteration #3, type ALL: wirelen solved = 872, spread = 4296, legal = 4359; time = 0.02s
 Info:     at iteration #4, type SLICE: wirelen solved = 2008, spread = 4067, legal = 4239; time = 0.01s
 Info:     at iteration #4, type MUX2_LUT7: wirelen solved = 4140, spread = 4192, legal = 4242; time = 0.01s
-Info:     at iteration #4, type MUX2_LUT6: wirelen solved = 4038, spread = 4077, legal = 4102; time = 0.01s
+Info:     at iteration #4, type MUX2_LUT6: wirelen solved = 4038, spread = 4077, legal = 4102; time = 0.00s
 Info:     at iteration #4, type MUX2_LUT8: wirelen solved = 4037, spread = 4037, legal = 4079; time = 0.01s
 Info:     at iteration #4, type MUX2_LUT5: wirelen solved = 3629, spread = 3657, legal = 3657; time = 0.01s
-Info:     at iteration #4, type VCC: wirelen solved = 3657, spread = 3657, legal = 3657; time = 0.00s
+Info:     at iteration #4, type VCC: wirelen solved = 3657, spread = 3657, legal = 3657; time = 0.01s
 Info:     at iteration #4, type GND: wirelen solved = 3657, spread = 3657, legal = 3657; time = 0.00s
 Info:     at iteration #4, type GSR: wirelen solved = 3657, spread = 3657, legal = 3657; time = 0.01s
 Info:     at iteration #4, type ALL: wirelen solved = 965, spread = 3674, legal = 3797; time = 0.01s
 Info:     at iteration #5, type SLICE: wirelen solved = 2055, spread = 3877, legal = 3989; time = 0.01s
 Info:     at iteration #5, type MUX2_LUT7: wirelen solved = 3918, spread = 3940, legal = 3967; time = 0.01s
 Info:     at iteration #5, type MUX2_LUT6: wirelen solved = 3824, spread = 3822, legal = 3839; time = 0.01s
-Info:     at iteration #5, type MUX2_LUT8: wirelen solved = 3776, spread = 3775, legal = 3803; time = 0.01s
+Info:     at iteration #5, type MUX2_LUT8: wirelen solved = 3776, spread = 3775, legal = 3803; time = 0.00s
 Info:     at iteration #5, type MUX2_LUT5: wirelen solved = 3407, spread = 3466, legal = 3481; time = 0.01s
 Info:     at iteration #5, type VCC: wirelen solved = 3481, spread = 3481, legal = 3481; time = 0.01s
-Info:     at iteration #5, type GND: wirelen solved = 3481, spread = 3481, legal = 3481; time = 0.01s
-Info:     at iteration #5, type GSR: wirelen solved = 3481, spread = 3481, legal = 3481; time = 0.01s
+Info:     at iteration #5, type GND: wirelen solved = 3481, spread = 3481, legal = 3481; time = 0.00s
+Info:     at iteration #5, type GSR: wirelen solved = 3481, spread = 3481, legal = 3481; time = 0.00s
 Info:     at iteration #5, type ALL: wirelen solved = 1074, spread = 3732, legal = 3868; time = 0.01s
 Info:     at iteration #6, type SLICE: wirelen solved = 2062, spread = 3956, legal = 4059; time = 0.01s
 Info:     at iteration #6, type MUX2_LUT7: wirelen solved = 3960, spread = 3974, legal = 4015; time = 0.01s
 Info:     at iteration #6, type MUX2_LUT6: wirelen solved = 3862, spread = 3910, legal = 3915; time = 0.01s
 Info:     at iteration #6, type MUX2_LUT8: wirelen solved = 3862, spread = 3862, legal = 3892; time = 0.01s
 Info:     at iteration #6, type MUX2_LUT5: wirelen solved = 3508, spread = 3636, legal = 3641; time = 0.01s
-Info:     at iteration #6, type VCC: wirelen solved = 3641, spread = 3641, legal = 3641; time = 0.01s
+Info:     at iteration #6, type VCC: wirelen solved = 3641, spread = 3641, legal = 3641; time = 0.00s
 Info:     at iteration #6, type GND: wirelen solved = 3641, spread = 3641, legal = 3641; time = 0.01s
-Info:     at iteration #6, type GSR: wirelen solved = 3641, spread = 3641, legal = 3641; time = 0.01s
+Info:     at iteration #6, type GSR: wirelen solved = 3641, spread = 3641, legal = 3641; time = 0.00s
 Info:     at iteration #6, type ALL: wirelen solved = 1194, spread = 3563, legal = 3747; time = 0.01s
-Info:     at iteration #7, type SLICE: wirelen solved = 2111, spread = 3550, legal = 3671; time = 0.01s
+Info:     at iteration #7, type SLICE: wirelen solved = 2111, spread = 3550, legal = 3671; time = 0.05s
 Info:     at iteration #7, type MUX2_LUT7: wirelen solved = 3601, spread = 3611, legal = 3667; time = 0.01s
 Info:     at iteration #7, type MUX2_LUT6: wirelen solved = 3545, spread = 3558, legal = 3573; time = 0.01s
 Info:     at iteration #7, type MUX2_LUT8: wirelen solved = 3533, spread = 3533, legal = 3573; time = 0.01s
 Info:     at iteration #7, type MUX2_LUT5: wirelen solved = 3282, spread = 3380, legal = 3393; time = 0.01s
 Info:     at iteration #7, type VCC: wirelen solved = 3393, spread = 3393, legal = 3393; time = 0.01s
 Info:     at iteration #7, type GND: wirelen solved = 3393, spread = 3393, legal = 3393; time = 0.01s
-Info:     at iteration #7, type GSR: wirelen solved = 3393, spread = 3393, legal = 3393; time = 0.01s
+Info:     at iteration #7, type GSR: wirelen solved = 3393, spread = 3393, legal = 3393; time = 0.00s
 Info:     at iteration #7, type ALL: wirelen solved = 1237, spread = 3437, legal = 3570; time = 0.01s
 Info:     at iteration #8, type SLICE: wirelen solved = 2170, spread = 3513, legal = 3663; time = 0.01s
 Info:     at iteration #8, type MUX2_LUT7: wirelen solved = 3574, spread = 3592, legal = 3609; time = 0.01s
-Info:     at iteration #8, type MUX2_LUT6: wirelen solved = 3466, spread = 3526, legal = 3538; time = 0.01s
+Info:     at iteration #8, type MUX2_LUT6: wirelen solved = 3466, spread = 3526, legal = 3538; time = 0.00s
 Info:     at iteration #8, type MUX2_LUT8: wirelen solved = 3495, spread = 3499, legal = 3536; time = 0.01s
 Info:     at iteration #8, type MUX2_LUT5: wirelen solved = 3091, spread = 3174, legal = 3201; time = 0.01s
-Info:     at iteration #8, type VCC: wirelen solved = 3201, spread = 3201, legal = 3201; time = 0.00s
-Info:     at iteration #8, type GND: wirelen solved = 3201, spread = 3201, legal = 3201; time = 0.01s
-Info:     at iteration #8, type GSR: wirelen solved = 3201, spread = 3201, legal = 3201; time = 0.01s
+Info:     at iteration #8, type VCC: wirelen solved = 3201, spread = 3201, legal = 3201; time = 0.01s
+Info:     at iteration #8, type GND: wirelen solved = 3201, spread = 3201, legal = 3201; time = 0.00s
+Info:     at iteration #8, type GSR: wirelen solved = 3201, spread = 3201, legal = 3201; time = 0.00s
 Info:     at iteration #8, type ALL: wirelen solved = 1323, spread = 3391, legal = 3538; time = 0.01s
 Info:     at iteration #9, type SLICE: wirelen solved = 2158, spread = 3641, legal = 3746; time = 0.01s
 Info:     at iteration #9, type MUX2_LUT7: wirelen solved = 3640, spread = 3679, legal = 3725; time = 0.01s
 Info:     at iteration #9, type MUX2_LUT6: wirelen solved = 3611, spread = 3654, legal = 3647; time = 0.01s
 Info:     at iteration #9, type MUX2_LUT8: wirelen solved = 3595, spread = 3600, legal = 3634; time = 0.01s
 Info:     at iteration #9, type MUX2_LUT5: wirelen solved = 3367, spread = 3521, legal = 3545; time = 0.01s
-Info:     at iteration #9, type VCC: wirelen solved = 3545, spread = 3545, legal = 3545; time = 0.00s
-Info:     at iteration #9, type GND: wirelen solved = 3545, spread = 3545, legal = 3545; time = 0.01s
-Info:     at iteration #9, type GSR: wirelen solved = 3545, spread = 3545, legal = 3545; time = 0.00s
+Info:     at iteration #9, type VCC: wirelen solved = 3545, spread = 3545, legal = 3545; time = 0.01s
+Info:     at iteration #9, type GND: wirelen solved = 3545, spread = 3545, legal = 3545; time = 0.00s
+Info:     at iteration #9, type GSR: wirelen solved = 3545, spread = 3545, legal = 3545; time = 0.01s
 Info:     at iteration #9, type ALL: wirelen solved = 1404, spread = 3652, legal = 3734; time = 0.01s
 Info:     at iteration #10, type SLICE: wirelen solved = 2186, spread = 3570, legal = 3604; time = 0.01s
 Info:     at iteration #10, type MUX2_LUT7: wirelen solved = 3543, spread = 3628, legal = 3638; time = 0.01s
-Info:     at iteration #10, type MUX2_LUT6: wirelen solved = 3505, spread = 3555, legal = 3585; time = 0.01s
+Info:     at iteration #10, type MUX2_LUT6: wirelen solved = 3505, spread = 3555, legal = 3585; time = 0.00s
 Info:     at iteration #10, type MUX2_LUT8: wirelen solved = 3560, spread = 3560, legal = 3601; time = 0.01s
 Info:     at iteration #10, type MUX2_LUT5: wirelen solved = 3310, spread = 3402, legal = 3420; time = 0.01s
-Info:     at iteration #10, type VCC: wirelen solved = 3420, spread = 3420, legal = 3420; time = 0.01s
-Info:     at iteration #10, type GND: wirelen solved = 3420, spread = 3420, legal = 3420; time = 0.01s
+Info:     at iteration #10, type VCC: wirelen solved = 3420, spread = 3420, legal = 3420; time = 0.00s
+Info:     at iteration #10, type GND: wirelen solved = 3420, spread = 3420, legal = 3420; time = 0.00s
 Info:     at iteration #10, type GSR: wirelen solved = 3420, spread = 3420, legal = 3420; time = 0.01s
 Info:     at iteration #10, type ALL: wirelen solved = 1563, spread = 3491, legal = 3599; time = 0.01s
 Info:     at iteration #11, type SLICE: wirelen solved = 2302, spread = 3623, legal = 3698; time = 0.01s
 Info:     at iteration #11, type MUX2_LUT7: wirelen solved = 3557, spread = 3649, legal = 3676; time = 0.01s
-Info:     at iteration #11, type MUX2_LUT6: wirelen solved = 3548, spread = 3610, legal = 3642; time = 0.01s
+Info:     at iteration #11, type MUX2_LUT6: wirelen solved = 3548, spread = 3610, legal = 3642; time = 0.00s
 Info:     at iteration #11, type MUX2_LUT8: wirelen solved = 3605, spread = 3605, legal = 3627; time = 0.01s
 Info:     at iteration #11, type MUX2_LUT5: wirelen solved = 3284, spread = 3337, legal = 3371; time = 0.01s
 Info:     at iteration #11, type VCC: wirelen solved = 3371, spread = 3371, legal = 3371; time = 0.01s
 Info:     at iteration #11, type GND: wirelen solved = 3371, spread = 3371, legal = 3371; time = 0.01s
 Info:     at iteration #11, type GSR: wirelen solved = 3371, spread = 3371, legal = 3371; time = 0.00s
 Info:     at iteration #11, type ALL: wirelen solved = 1610, spread = 3377, legal = 3453; time = 0.01s
-Info:     at iteration #12, type SLICE: wirelen solved = 2276, spread = 3628, legal = 3694; time = 0.00s
-Info:     at iteration #12, type MUX2_LUT7: wirelen solved = 3580, spread = 3654, legal = 3663; time = 0.02s
-Info:     at iteration #12, type MUX2_LUT6: wirelen solved = 3562, spread = 3602, legal = 3618; time = 0.00s
-Info:     at iteration #12, type MUX2_LUT8: wirelen solved = 3583, spread = 3594, legal = 3614; time = 0.02s
+Info:     at iteration #12, type SLICE: wirelen solved = 2276, spread = 3628, legal = 3694; time = 0.02s
+Info:     at iteration #12, type MUX2_LUT7: wirelen solved = 3580, spread = 3654, legal = 3663; time = 0.01s
+Info:     at iteration #12, type MUX2_LUT6: wirelen solved = 3562, spread = 3602, legal = 3618; time = 0.01s
+Info:     at iteration #12, type MUX2_LUT8: wirelen solved = 3583, spread = 3594, legal = 3614; time = 0.01s
 Info:     at iteration #12, type MUX2_LUT5: wirelen solved = 3282, spread = 3326, legal = 3349; time = 0.01s
 Info:     at iteration #12, type VCC: wirelen solved = 3349, spread = 3349, legal = 3349; time = 0.01s
 Info:     at iteration #12, type GND: wirelen solved = 3349, spread = 3349, legal = 3349; time = 0.00s
 Info:     at iteration #12, type GSR: wirelen solved = 3349, spread = 3349, legal = 3349; time = 0.01s
 Info:     at iteration #12, type ALL: wirelen solved = 1612, spread = 3435, legal = 3615; time = 0.01s
 Info:     at iteration #13, type SLICE: wirelen solved = 2326, spread = 3233, legal = 3369; time = 0.01s
-Info:     at iteration #13, type MUX2_LUT7: wirelen solved = 3297, spread = 3371, legal = 3386; time = 0.00s
-Info:     at iteration #13, type MUX2_LUT6: wirelen solved = 3308, spread = 3352, legal = 3374; time = 0.00s
-Info:     at iteration #13, type MUX2_LUT8: wirelen solved = 3349, spread = 3349, legal = 3368; time = 0.02s
-Info:     at iteration #13, type MUX2_LUT5: wirelen solved = 3118, spread = 3209, legal = 3217; time = 0.00s
+Info:     at iteration #13, type MUX2_LUT7: wirelen solved = 3297, spread = 3371, legal = 3386; time = 0.01s
+Info:     at iteration #13, type MUX2_LUT6: wirelen solved = 3308, spread = 3352, legal = 3374; time = 0.01s
+Info:     at iteration #13, type MUX2_LUT8: wirelen solved = 3349, spread = 3349, legal = 3368; time = 0.00s
+Info:     at iteration #13, type MUX2_LUT5: wirelen solved = 3118, spread = 3209, legal = 3217; time = 0.01s
 Info:     at iteration #13, type VCC: wirelen solved = 3217, spread = 3217, legal = 3217; time = 0.00s
-Info:     at iteration #13, type GND: wirelen solved = 3217, spread = 3217, legal = 3217; time = 0.02s
-Info:     at iteration #13, type GSR: wirelen solved = 3217, spread = 3217, legal = 3217; time = 0.00s
-Info:     at iteration #13, type ALL: wirelen solved = 1642, spread = 3346, legal = 3466; time = 0.02s
-Info:     at iteration #14, type SLICE: wirelen solved = 2304, spread = 3286, legal = 3435; time = 0.02s
-Info:     at iteration #14, type MUX2_LUT7: wirelen solved = 3382, spread = 3448, legal = 3503; time = 0.00s
-Info:     at iteration #14, type MUX2_LUT6: wirelen solved = 3450, spread = 3501, legal = 3518; time = 0.00s
+Info:     at iteration #13, type GND: wirelen solved = 3217, spread = 3217, legal = 3217; time = 0.00s
+Info:     at iteration #13, type GSR: wirelen solved = 3217, spread = 3217, legal = 3217; time = 0.01s
+Info:     at iteration #13, type ALL: wirelen solved = 1642, spread = 3346, legal = 3466; time = 0.01s
+Info:     at iteration #14, type SLICE: wirelen solved = 2304, spread = 3286, legal = 3435; time = 0.01s
+Info:     at iteration #14, type MUX2_LUT7: wirelen solved = 3382, spread = 3448, legal = 3503; time = 0.01s
+Info:     at iteration #14, type MUX2_LUT6: wirelen solved = 3450, spread = 3501, legal = 3518; time = 0.01s
 Info:     at iteration #14, type MUX2_LUT8: wirelen solved = 3497, spread = 3497, legal = 3530; time = 0.01s
-Info:     at iteration #14, type MUX2_LUT5: wirelen solved = 3398, spread = 3534, legal = 3568; time = 0.00s
+Info:     at iteration #14, type MUX2_LUT5: wirelen solved = 3398, spread = 3534, legal = 3568; time = 0.01s
 Info:     at iteration #14, type VCC: wirelen solved = 3568, spread = 3568, legal = 3568; time = 0.00s
-Info:     at iteration #14, type GND: wirelen solved = 3568, spread = 3568, legal = 3568; time = 0.02s
+Info:     at iteration #14, type GND: wirelen solved = 3568, spread = 3568, legal = 3568; time = 0.01s
 Info:     at iteration #14, type GSR: wirelen solved = 3568, spread = 3568, legal = 3568; time = 0.01s
 Info:     at iteration #14, type ALL: wirelen solved = 1704, spread = 3363, legal = 3427; time = 0.01s
-Info:     at iteration #15, type SLICE: wirelen solved = 2296, spread = 3197, legal = 3313; time = 0.02s
-Info:     at iteration #15, type MUX2_LUT7: wirelen solved = 3236, spread = 3284, legal = 3308; time = 0.00s
-Info:     at iteration #15, type MUX2_LUT6: wirelen solved = 3237, spread = 3339, legal = 3360; time = 0.02s
-Info:     at iteration #15, type MUX2_LUT8: wirelen solved = 3345, spread = 3345, legal = 3359; time = 0.00s
-Info:     at iteration #15, type MUX2_LUT5: wirelen solved = 3250, spread = 3387, legal = 3397; time = 0.00s
-Info:     at iteration #15, type VCC: wirelen solved = 3397, spread = 3397, legal = 3397; time = 0.01s
+Info:     at iteration #15, type SLICE: wirelen solved = 2296, spread = 3197, legal = 3313; time = 0.01s
+Info:     at iteration #15, type MUX2_LUT7: wirelen solved = 3236, spread = 3284, legal = 3308; time = 0.01s
+Info:     at iteration #15, type MUX2_LUT6: wirelen solved = 3237, spread = 3339, legal = 3360; time = 0.00s
+Info:     at iteration #15, type MUX2_LUT8: wirelen solved = 3345, spread = 3345, legal = 3359; time = 0.01s
+Info:     at iteration #15, type MUX2_LUT5: wirelen solved = 3250, spread = 3387, legal = 3397; time = 0.01s
+Info:     at iteration #15, type VCC: wirelen solved = 3397, spread = 3397, legal = 3397; time = 0.00s
 Info:     at iteration #15, type GND: wirelen solved = 3397, spread = 3397, legal = 3397; time = 0.00s
 Info:     at iteration #15, type GSR: wirelen solved = 3397, spread = 3397, legal = 3397; time = 0.00s
-Info:     at iteration #15, type ALL: wirelen solved = 1676, spread = 3370, legal = 3456; time = 0.02s
+Info:     at iteration #15, type ALL: wirelen solved = 1676, spread = 3370, legal = 3456; time = 0.01s
 Info:     at iteration #16, type SLICE: wirelen solved = 2336, spread = 3248, legal = 3382; time = 0.01s
 Info:     at iteration #16, type MUX2_LUT7: wirelen solved = 3308, spread = 3351, legal = 3355; time = 0.01s
-Info:     at iteration #16, type MUX2_LUT6: wirelen solved = 3272, spread = 3369, legal = 3381; time = 0.00s
+Info:     at iteration #16, type MUX2_LUT6: wirelen solved = 3272, spread = 3369, legal = 3381; time = 0.01s
 Info:     at iteration #16, type MUX2_LUT8: wirelen solved = 3374, spread = 3374, legal = 3388; time = 0.00s
-Info:     at iteration #16, type MUX2_LUT5: wirelen solved = 3261, spread = 3393, legal = 3409; time = 0.00s
+Info:     at iteration #16, type MUX2_LUT5: wirelen solved = 3261, spread = 3393, legal = 3409; time = 0.01s
 Info:     at iteration #16, type VCC: wirelen solved = 3409, spread = 3409, legal = 3409; time = 0.01s
-Info:     at iteration #16, type GND: wirelen solved = 3409, spread = 3409, legal = 3409; time = 0.00s
-Info:     at iteration #16, type GSR: wirelen solved = 3409, spread = 3409, legal = 3409; time = 0.00s
-Info:     at iteration #16, type ALL: wirelen solved = 1713, spread = 3324, legal = 3425; time = 0.02s
-Info:     at iteration #17, type SLICE: wirelen solved = 2327, spread = 3205, legal = 3255; time = 0.02s
+Info:     at iteration #16, type GND: wirelen solved = 3409, spread = 3409, legal = 3409; time = 0.01s
+Info:     at iteration #16, type GSR: wirelen solved = 3409, spread = 3409, legal = 3409; time = 0.01s
+Info:     at iteration #16, type ALL: wirelen solved = 1713, spread = 3324, legal = 3425; time = 0.01s
+Info:     at iteration #17, type SLICE: wirelen solved = 2327, spread = 3205, legal = 3255; time = 0.01s
 Info:     at iteration #17, type MUX2_LUT7: wirelen solved = 3185, spread = 3204, legal = 3234; time = 0.01s
-Info:     at iteration #17, type MUX2_LUT6: wirelen solved = 3170, spread = 3225, legal = 3235; time = 0.00s
-Info:     at iteration #17, type MUX2_LUT8: wirelen solved = 3218, spread = 3223, legal = 3255; time = 0.00s
+Info:     at iteration #17, type MUX2_LUT6: wirelen solved = 3170, spread = 3225, legal = 3235; time = 0.01s
+Info:     at iteration #17, type MUX2_LUT8: wirelen solved = 3218, spread = 3223, legal = 3255; time = 0.01s
 Info:     at iteration #17, type MUX2_LUT5: wirelen solved = 3159, spread = 3298, legal = 3309; time = 0.01s
 Info:     at iteration #17, type VCC: wirelen solved = 3309, spread = 3309, legal = 3309; time = 0.00s
 Info:     at iteration #17, type GND: wirelen solved = 3309, spread = 3309, legal = 3309; time = 0.00s
 Info:     at iteration #17, type GSR: wirelen solved = 3309, spread = 3309, legal = 3309; time = 0.01s
-Info:     at iteration #17, type ALL: wirelen solved = 1809, spread = 3332, legal = 3430; time = 0.02s
+Info:     at iteration #17, type ALL: wirelen solved = 1809, spread = 3332, legal = 3430; time = 0.01s
 Info:     at iteration #18, type SLICE: wirelen solved = 2379, spread = 3262, legal = 3347; time = 0.01s
-Info:     at iteration #18, type MUX2_LUT7: wirelen solved = 3296, spread = 3347, legal = 3395; time = 0.00s
-Info:     at iteration #18, type MUX2_LUT6: wirelen solved = 3307, spread = 3378, legal = 3387; time = 0.00s
-Info:     at iteration #18, type MUX2_LUT8: wirelen solved = 3382, spread = 3382, legal = 3410; time = 0.02s
-Info:     at iteration #18, type MUX2_LUT5: wirelen solved = 3257, spread = 3399, legal = 3407; time = 0.00s
-Info:     at iteration #18, type VCC: wirelen solved = 3407, spread = 3407, legal = 3407; time = 0.01s
-Info:     at iteration #18, type GND: wirelen solved = 3407, spread = 3407, legal = 3407; time = 0.00s
+Info:     at iteration #18, type MUX2_LUT7: wirelen solved = 3296, spread = 3347, legal = 3395; time = 0.01s
+Info:     at iteration #18, type MUX2_LUT6: wirelen solved = 3307, spread = 3378, legal = 3387; time = 0.01s
+Info:     at iteration #18, type MUX2_LUT8: wirelen solved = 3382, spread = 3382, legal = 3410; time = 0.00s
+Info:     at iteration #18, type MUX2_LUT5: wirelen solved = 3257, spread = 3399, legal = 3407; time = 0.01s
+Info:     at iteration #18, type VCC: wirelen solved = 3407, spread = 3407, legal = 3407; time = 0.00s
+Info:     at iteration #18, type GND: wirelen solved = 3407, spread = 3407, legal = 3407; time = 0.01s
 Info:     at iteration #18, type GSR: wirelen solved = 3407, spread = 3407, legal = 3407; time = 0.00s
-Info:     at iteration #18, type ALL: wirelen solved = 1759, spread = 3323, legal = 3383; time = 0.02s
-Info:     at iteration #19, type SLICE: wirelen solved = 2367, spread = 3583, legal = 3675; time = 0.02s
-Info:     at iteration #19, type MUX2_LUT7: wirelen solved = 3570, spread = 3627, legal = 3652; time = 0.00s
-Info:     at iteration #19, type MUX2_LUT6: wirelen solved = 3594, spread = 3655, legal = 3645; time = 0.00s
+Info:     at iteration #18, type ALL: wirelen solved = 1759, spread = 3323, legal = 3383; time = 0.01s
+Info:     at iteration #19, type SLICE: wirelen solved = 2367, spread = 3583, legal = 3675; time = 0.01s
+Info:     at iteration #19, type MUX2_LUT7: wirelen solved = 3570, spread = 3627, legal = 3652; time = 0.01s
+Info:     at iteration #19, type MUX2_LUT6: wirelen solved = 3594, spread = 3655, legal = 3645; time = 0.01s
 Info:     at iteration #19, type MUX2_LUT8: wirelen solved = 3644, spread = 3647, legal = 3644; time = 0.01s
-Info:     at iteration #19, type MUX2_LUT5: wirelen solved = 3444, spread = 3586, legal = 3589; time = 0.00s
+Info:     at iteration #19, type MUX2_LUT5: wirelen solved = 3444, spread = 3586, legal = 3589; time = 0.01s
 Info:     at iteration #19, type VCC: wirelen solved = 3589, spread = 3589, legal = 3589; time = 0.00s
-Info:     at iteration #19, type GND: wirelen solved = 3589, spread = 3589, legal = 3589; time = 0.02s
+Info:     at iteration #19, type GND: wirelen solved = 3589, spread = 3589, legal = 3589; time = 0.01s
 Info:     at iteration #19, type GSR: wirelen solved = 3589, spread = 3589, legal = 3589; time = 0.00s
-Info:     at iteration #19, type ALL: wirelen solved = 1837, spread = 3893, legal = 3992; time = 0.02s
+Info:     at iteration #19, type ALL: wirelen solved = 1837, spread = 3893, legal = 3992; time = 0.01s
 Info:     at iteration #20, type SLICE: wirelen solved = 2507, spread = 3767, legal = 3845; time = 0.01s
-Info:     at iteration #20, type MUX2_LUT7: wirelen solved = 3739, spread = 3778, legal = 3802; time = 0.00s
-Info:     at iteration #20, type MUX2_LUT6: wirelen solved = 3725, spread = 3797, legal = 3810; time = 0.02s
+Info:     at iteration #20, type MUX2_LUT7: wirelen solved = 3739, spread = 3778, legal = 3802; time = 0.01s
+Info:     at iteration #20, type MUX2_LUT6: wirelen solved = 3725, spread = 3797, legal = 3810; time = 0.01s
 Info:     at iteration #20, type MUX2_LUT8: wirelen solved = 3801, spread = 3801, legal = 3808; time = 0.00s
 Info:     at iteration #20, type MUX2_LUT5: wirelen solved = 3702, spread = 3821, legal = 3820; time = 0.01s
-Info:     at iteration #20, type VCC: wirelen solved = 3820, spread = 3820, legal = 3820; time = 0.01s
-Info:     at iteration #20, type GND: wirelen solved = 3820, spread = 3820, legal = 3820; time = 0.00s
+Info:     at iteration #20, type VCC: wirelen solved = 3820, spread = 3820, legal = 3820; time = 0.00s
+Info:     at iteration #20, type GND: wirelen solved = 3820, spread = 3820, legal = 3820; time = 0.01s
 Info:     at iteration #20, type GSR: wirelen solved = 3820, spread = 3820, legal = 3820; time = 0.00s
-Info:     at iteration #20, type ALL: wirelen solved = 1947, spread = 3655, legal = 3717; time = 0.02s
+Info:     at iteration #20, type ALL: wirelen solved = 1947, spread = 3655, legal = 3717; time = 0.01s
 Info:     at iteration #21, type SLICE: wirelen solved = 2428, spread = 3518, legal = 3556; time = 0.01s
-Info:     at iteration #21, type MUX2_LUT7: wirelen solved = 3492, spread = 3582, legal = 3621; time = 0.02s
+Info:     at iteration #21, type MUX2_LUT7: wirelen solved = 3492, spread = 3582, legal = 3621; time = 0.01s
 Info:     at iteration #21, type MUX2_LUT6: wirelen solved = 3566, spread = 3607, legal = 3606; time = 0.01s
-Info:     at iteration #21, type MUX2_LUT8: wirelen solved = 3591, spread = 3596, legal = 3643; time = 0.00s
+Info:     at iteration #21, type MUX2_LUT8: wirelen solved = 3591, spread = 3596, legal = 3643; time = 0.01s
 Info:     at iteration #21, type MUX2_LUT5: wirelen solved = 3522, spread = 3637, legal = 3654; time = 0.01s
 Info:     at iteration #21, type VCC: wirelen solved = 3654, spread = 3654, legal = 3654; time = 0.00s
 Info:     at iteration #21, type GND: wirelen solved = 3654, spread = 3654, legal = 3654; time = 0.00s
-Info:     at iteration #21, type GSR: wirelen solved = 3654, spread = 3654, legal = 3654; time = 0.02s
-Info:     at iteration #21, type ALL: wirelen solved = 1963, spread = 3397, legal = 3494; time = 0.02s
-Info:     at iteration #22, type SLICE: wirelen solved = 2542, spread = 3255, legal = 3354; time = 0.02s
-Info:     at iteration #22, type MUX2_LUT7: wirelen solved = 3277, spread = 3369, legal = 3429; time = 0.00s
+Info:     at iteration #21, type GSR: wirelen solved = 3654, spread = 3654, legal = 3654; time = 0.01s
+Info:     at iteration #21, type ALL: wirelen solved = 1963, spread = 3397, legal = 3494; time = 0.01s
+Info:     at iteration #22, type SLICE: wirelen solved = 2542, spread = 3255, legal = 3354; time = 0.01s
+Info:     at iteration #22, type MUX2_LUT7: wirelen solved = 3277, spread = 3369, legal = 3429; time = 0.01s
 Info:     at iteration #22, type MUX2_LUT6: wirelen solved = 3383, spread = 3430, legal = 3476; time = 0.00s
-Info:     at iteration #22, type MUX2_LUT8: wirelen solved = 3474, spread = 3473, legal = 3471; time = 0.02s
-Info:     at iteration #22, type MUX2_LUT5: wirelen solved = 3286, spread = 3471, legal = 3487; time = 0.00s
-Info:     at iteration #22, type VCC: wirelen solved = 3487, spread = 3487, legal = 3487; time = 0.00s
-Info:     at iteration #22, type GND: wirelen solved = 3487, spread = 3487, legal = 3487; time = 0.02s
+Info:     at iteration #22, type MUX2_LUT8: wirelen solved = 3474, spread = 3473, legal = 3471; time = 0.01s
+Info:     at iteration #22, type MUX2_LUT5: wirelen solved = 3286, spread = 3471, legal = 3487; time = 0.01s
+Info:     at iteration #22, type VCC: wirelen solved = 3487, spread = 3487, legal = 3487; time = 0.01s
+Info:     at iteration #22, type GND: wirelen solved = 3487, spread = 3487, legal = 3487; time = 0.00s
 Info:     at iteration #22, type GSR: wirelen solved = 3487, spread = 3487, legal = 3487; time = 0.00s
-Info:     at iteration #22, type ALL: wirelen solved = 1944, spread = 3553, legal = 3685; time = 0.02s
-Info:     at iteration #23, type SLICE: wirelen solved = 2409, spread = 3440, legal = 3650; time = 0.02s
+Info:     at iteration #22, type ALL: wirelen solved = 1944, spread = 3553, legal = 3685; time = 0.01s
+Info:     at iteration #23, type SLICE: wirelen solved = 2409, spread = 3440, legal = 3650; time = 0.01s
 Info:     at iteration #23, type MUX2_LUT7: wirelen solved = 3568, spread = 3623, legal = 3652; time = 0.01s
 Info:     at iteration #23, type MUX2_LUT6: wirelen solved = 3596, spread = 3672, legal = 3694; time = 0.01s
 Info:     at iteration #23, type MUX2_LUT8: wirelen solved = 3684, spread = 3687, legal = 3727; time = 0.01s
 Info:     at iteration #23, type MUX2_LUT5: wirelen solved = 3576, spread = 3765, legal = 3765; time = 0.01s
-Info:     at iteration #23, type VCC: wirelen solved = 3765, spread = 3765, legal = 3765; time = 0.00s
+Info:     at iteration #23, type VCC: wirelen solved = 3765, spread = 3765, legal = 3765; time = 0.01s
 Info:     at iteration #23, type GND: wirelen solved = 3765, spread = 3765, legal = 3765; time = 0.01s
-Info:     at iteration #23, type GSR: wirelen solved = 3765, spread = 3765, legal = 3765; time = 0.00s
+Info:     at iteration #23, type GSR: wirelen solved = 3765, spread = 3765, legal = 3765; time = 0.01s
 Info:     at iteration #23, type ALL: wirelen solved = 1939, spread = 3542, legal = 3645; time = 0.01s
-Info: HeAP Placer Time: 1.63s
-Info:   of which solving equations: 1.25s
-Info:   of which spreading cells: 0.14s
-Info:   of which strict legalisation: 0.08s
+Info: HeAP Placer Time: 1.67s
+Info:   of which solving equations: 1.29s
+Info:   of which spreading cells: 0.10s
+Info:   of which strict legalisation: 0.10s
 
 Info: Running simulated annealing placer for refinement.
 Info:   at iteration #1: temp = 0.000000, timing cost = 375, wirelen = 3383
@@ -262,7 +262,7 @@ Info:   at iteration #15: temp = 0.000000, timing cost = 182, wirelen = 2395
 Info:   at iteration #20: temp = 0.000000, timing cost = 174, wirelen = 2336
 Info:   at iteration #25: temp = 0.000000, timing cost = 166, wirelen = 2299
 Info:   at iteration #29: temp = 0.000000, timing cost = 166, wirelen = 2286 
-Info: SA placement time 1.46s
+Info: SA placement time 1.48s
 
 Info: Max frequency for clock 'u_antirrebote.clk': 39.34 MHz (PASS at 27.00 MHz)
 
@@ -292,7 +292,7 @@ Info: [ 31329,  32561) |*******************+
 Info: [ 32561,  33793) |************************+
 Info: [ 33793,  35025) |**********************************************+
 Info: [ 35025,  36257) |************************************************************ 
-Info: Checksum: 0xfd8614ef
+Info: Checksum: 0xd1f14f62
 Info: Find global nets...
 Info: Routing globals...
 Info:   Route net u_antirrebote.clk, use clock #0.
@@ -304,14 +304,14 @@ Info: Routing 3311 arcs.
 Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
 Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
 Info:       1000 |      214        785 |  214   785 |      2757|       0.34       0.34|
-Info:       2000 |      416       1583 |  202   798 |      2146|       0.25       0.59|
-Info:       3000 |      519       2480 |  103   897 |      1302|       1.26       1.85|
-Info:       4000 |      693       3306 |  174   826 |       611|       4.26       6.11|
-Info:       5000 |      976       4023 |  283   717 |       226|       2.73       8.84|
-Info:       5371 |     1049       4322 |   73   299 |         0|       1.18      10.01|
+Info:       2000 |      416       1583 |  202   798 |      2146|       0.24       0.58|
+Info:       3000 |      519       2480 |  103   897 |      1302|       1.21       1.79|
+Info:       4000 |      693       3306 |  174   826 |       611|       4.17       5.96|
+Info:       5000 |      976       4023 |  283   717 |       226|       2.65       8.61|
+Info:       5371 |     1049       4322 |   73   299 |         0|       1.14       9.74|
 Info: Routing complete.
-Info: Router1 time 10.01s
-Info: Checksum: 0xe71f557d
+Info: Router1 time 9.74s
+Info: Checksum: 0x006afd68
 
 Info: Critical path report for clock 'u_antirrebote.clk' (posedge -> posedge):
 Info: curr total
